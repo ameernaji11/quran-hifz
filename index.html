@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!-- Replaced by `flutter build web --base-href`. Must start and end with "/". -->
+  <base href="/quran-hifz/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Quran Hifz — تسميع وحفظ القرآن الكريم. مجاني، يعمل دون إنترنت. Developed by Ameer Naji.">
+  <meta name="theme-color" content="#FAF7F0">
+  <!-- Only load from this site (plus the browser's speech service). -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+
+  <!-- iPhone / iPad: "Add to Home Screen" runs it like an app -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Quran Hifz">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Quran Hifz</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; background: #FAF7F0; }
+    #splash { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center;
+              justify-content: center; font-family: system-ui, sans-serif; color: #B7791F; }
+    #splash b { font-size: 28px; color: #1F1F1F; }
+  </style>
+</head>
+<body>
+  <div id="splash"><b>Quran Hifz</b><span>… جارٍ التحميل</span></div>
+  <script>
+    // Offline support: cache the app after the first visit.
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('qh-sw.js').catch(function () {});
+      });
+    }
+    window.addEventListener('flutter-first-frame', function () {
+      var s = document.getElementById('splash'); if (s) s.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
