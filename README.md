@@ -9,4 +9,4 @@ On iPhone: open in Safari → Share → **Add to Home Screen**.
 - Quran text: Uthmanic Hafs (King Fahd Glorious Quran Printing Complex), via Quran.com.
 - Fonts: KFGQPC Uthmanic Script HAFS; Tajawal (SIL Open Font License, see FONT-LICENSE-Tajawal.txt).
 
-Developed by Ameer Naji.
+Developed by Ameer Hicham Naji.

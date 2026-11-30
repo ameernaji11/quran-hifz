@@ -110502,14 +110502,14 @@ if(A.bP(b.h(0,"pinHash"))!=null)c.push(A.jI(!1,j,j,j,!0,j,j,j,!0,j,B.TN,j,j,j,j,
 d.push(A.aaQ(A.br(c,B.o,B.m,B.r,0,B.A),j,j,j,j))
 d.push(e.mZ($.x?"About":"\u0639\u0646 \u0627\u0644\u062a\u0637\u0628\u064a\u0642"))
 e=A.Q("Quran Hifz",j,j,j,j,A.ae(j,j,B.bQ,j,j,j,j,j,f,j,j,22,j,j,B.bT,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)
-c=$.x?"Version 1.3.1":"\u0627\u0644\u0625\u0635\u062f\u0627\u0631 \u0661.\u0663.\u0661"
+c=$.x?"Version 1.3.2":"\u0627\u0644\u0625\u0635\u062f\u0627\u0631 \u0661.\u0663.\u0662"
 c=A.Q(c,j,j,j,j,A.ae(j,j,j,j,j,j,j,j,f,j,j,14,j,j,B.x,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)
 b=$.x?"Quran text in Uthmani script from Quran.com\n(Madani Mushaf \u2014 King Fahd Complex)":"\u0646\u0635 \u0627\u0644\u0642\u0631\u0622\u0646 \u0627\u0644\u0643\u0631\u064a\u0645 \u0628\u0627\u0644\u0631\u0633\u0645 \u0627\u0644\u0639\u062b\u0645\u0627\u0646\u064a \u0645\u0646 Quran.com\n(\u0645\u0635\u062d\u0641 \u0627\u0644\u0645\u062f\u064a\u0646\u0629 \u2014 \u0645\u062c\u0645\u0639 \u0627\u0644\u0645\u0644\u0643 \u0641\u0647\u062f)"
 b=A.Q(b,j,j,j,j,A.ae(j,j,j,j,j,j,j,j,f,j,j,14,j,j,B.x,j,j,!0,j,j,j,j,j,j,j,j),B.aB,j,j)
 a0=$.x?"No ads \u2022 No accounts \u2022 Data stays on this device":"\u0644\u0627 \u0625\u0639\u0644\u0627\u0646\u0627\u062a \u2022 \u0644\u0627 \u062d\u0633\u0627\u0628\u0627\u062a \u2022 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0645\u062d\u0641\u0648\u0638\u0629 \u0639\u0644\u0649 \u0627\u0644\u062c\u0647\u0627\u0632 \u0641\u0642\u0637"
 a0=A.Q(a0,j,j,j,j,A.ae(j,j,B.dE,j,j,j,j,j,f,j,j,13,j,j,B.x,j,j,!0,j,j,j,j,j,j,j,j),B.aB,j,j)
-a1=A.Q("\u062a\u0637\u0648\u064a\u0631: \u0623\u0645\u064a\u0631 \u0646\u0627\u062c\u064a",j,j,j,j,A.ae(j,j,B.bR,j,j,j,j,j,f,j,j,17,j,j,B.am,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)
-a2=A.Q("Developed by Ameer Naji",j,j,j,j,A.ae(j,j,j,j,j,j,j,j,f,j,j,13,j,j,B.x,j,j,!0,j,j,j,j,j,j,j,j),j,B.j,j)
+a1=A.Q("\u062a\u0637\u0648\u064a\u0631: \u0623\u0645\u064a\u0631 \u0647\u0634\u0627\u0645 \u0646\u0627\u062c\u064a",j,j,j,j,A.ae(j,j,B.bR,j,j,j,j,j,f,j,j,17,j,j,B.am,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)
+a2=A.Q("Developed by Ameer Hicham Naji",j,j,j,j,A.ae(j,j,j,j,j,j,j,j,f,j,j,13,j,j,B.x,j,j,!0,j,j,j,j,j,j,j,j),j,B.j,j)
 a3=A.cz(14)
 a4=A.jw(B.bR.j9(0.5),B.q,1)
 a5=A.b([B.Tw,B.ix,A.Q("\u0644\u0627 \u062a\u0646\u0633\u0648\u0646\u0627 \u0645\u0646 \u0635\u0627\u0644\u062d \u062f\u0639\u0627\u0626\u0643\u0645\u060c \u0644\u064a \u0648\u0644\u0648\u0627\u0644\u062f\u064a\u064e\u0651",j,j,j,j,A.ae(j,j,B.bQ,j,j,j,j,j,f,j,j,17,j,j,B.am,j,j,!0,j,j,j,j,j,j,j,j),B.aB,B.a_,j)],a)
@@ -111032,7 +111032,7 @@ return A.cA(s,A.Q(b,s,s,s,s,A.ae(s,s,r.c,s,s,s,s,s,"Tajawal",s,s,12,s,s,B.am,s,s
 $S:665}
 A.Q1.prototype={
 H(a){var s=null
-return A.io(!0,A.cA(s,A.br(A.b([A.Q("\u062a\u0637\u0648\u064a\u0631: \u0623\u0645\u064a\u0631 \u0646\u0627\u062c\u064a",s,s,s,s,A.ae(s,s,B.jk,s,s,s,s,s,"Tajawal",s,s,15,s,s,B.am,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),A.Q("Developed by Ameer Naji",s,s,s,s,A.ae(s,s,B.mH,s,s,s,s,s,"Tajawal",s,s,12,s,s,B.x,s,s,!0,s,s,s,s,s,s,s,s),s,B.j,s)],t.p),B.o,B.m,B.ae,0,B.A),B.t,s,s,B.MN,s,s,s,s,B.Rg,s,s,1/0),!1,B.a7,!1)}}
+return A.io(!0,A.cA(s,A.br(A.b([A.Q("\u062a\u0637\u0648\u064a\u0631: \u0623\u0645\u064a\u0631 \u0647\u0634\u0627\u0645 \u0646\u0627\u062c\u064a",s,s,s,s,A.ae(s,s,B.jk,s,s,s,s,s,"Tajawal",s,s,15,s,s,B.am,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),A.Q("Developed by Ameer Hicham Naji",s,s,s,s,A.ae(s,s,B.mH,s,s,s,s,s,"Tajawal",s,s,12,s,s,B.x,s,s,!0,s,s,s,s,s,s,s,s),s,B.j,s)],t.p),B.o,B.m,B.ae,0,B.A),B.t,s,s,B.MN,s,s,s,s,B.Rg,s,s,1/0),!1,B.a7,!1)}}
 A.BK.prototype={
 H(a){var s=null,r=A.Q(this.c,s,s,s,s,A.ae(s,s,s,s,s,s,s,s,"Tajawal",s,s,17,s,s,B.x,s,s,!0,s,s,s,s,s,s,s,s),B.aB,s,s)
 return A.dI(new A.aM(B.hK,A.br(A.b([B.TQ,B.cy,r,B.h3,A.m_(B.Tr,A.Q($.x?"Try again":"\u062d\u0627\u0648\u0644 \u0645\u0631\u0629 \u0623\u062e\u0631\u0649",s,s,s,s,s,s,s,s),this.d)],t.p),B.o,B.m,B.ae,0,B.A),s),s,s)}}
