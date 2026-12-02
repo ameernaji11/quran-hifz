@@ -114778,8 +114778,8 @@ A.axl.prototype={
 $0(){return B.ah},
 $S:680}
 A.ww.prototype={
-F(a){var s,r,q,p,o,n,m,l,k,j=null,i="Tajawal",h=A.jx(j,!0,j,j,j,j,j,A.x($.m?"About":"\u0639\u0646 \u0627\u0644\u062a\u0637\u0628\u064a\u0642",j,j,j,j,j,j,j,j),j,j),g=A.D6(B.bF,B.W_,38),f=A.x("Quran Hifz",j,j,j,j,A.a2(j,j,B.bF,j,j,j,j,j,i,j,j,26,j,j,B.b2,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),e="\u0627\u0644\u0625\u0635\u062f\u0627\u0631 "+A.a1("1.7.0")
-if($.m)e="Version 1.7.0"
+F(a){var s,r,q,p,o,n,m,l,k,j=null,i="Tajawal",h=A.jx(j,!0,j,j,j,j,j,A.x($.m?"About":"\u0639\u0646 \u0627\u0644\u062a\u0637\u0628\u064a\u0642",j,j,j,j,j,j,j,j),j,j),g=A.D6(B.bF,B.W_,38),f=A.x("Quran Hifz",j,j,j,j,A.a2(j,j,B.bF,j,j,j,j,j,i,j,j,26,j,j,B.b2,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),e="\u0627\u0644\u0625\u0635\u062f\u0627\u0631 "+A.a1("1.7.1")
+if($.m)e="Version 1.7.1"
 if($.M)s=4289309097
 else s=$.O?4285488709:4285426274
 s=A.x(e,j,j,j,j,A.a2(j,j,A.v(s),j,j,j,j,j,i,j,j,14,j,j,B.u,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)
@@ -118943,8 +118943,8 @@ if($.M)b=e
 else b=$.O?d:f
 b=A.by(B.Va,A.v(b),g,g)
 a0=A.x($.m?"About":c,g,g,g,g,g,g,g,g)
-a1="\u0627\u0644\u0625\u0635\u062f\u0627\u0631 "+A.a1("1.7.0")
-a.push(A.wM(A.fk(!1,g,g,g,!0,g,g,g,!0,g,b,g,g,g,g,new A.axA(a9),!1,g,g,g,g,A.x($.m?"Version 1.7.0":a1,g,g,g,g,g,g,g,g),g,a0,g,B.Wj,g),g,g,g,g))
+a1="\u0627\u0644\u0625\u0635\u062f\u0627\u0631 "+A.a1("1.7.1")
+a.push(A.wM(A.fk(!1,g,g,g,!0,g,g,g,!0,g,b,g,g,g,g,new A.axA(a9),!1,g,g,g,g,A.x($.m?"Version 1.7.1":a1,g,g,g,g,g,g,g,g),g,a0,g,B.Wj,g),g,g,g,g))
 return A.kF(a,B.bi,g,!1)},
 $S:257}
 A.axu.prototype={
