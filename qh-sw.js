@@ -1,6 +1,6 @@
 ﻿// Quran Hifz offline cache (cache-first for this site's own files).
 // Bump VERSION on every release so phones pick up the new build.
-const VERSION = 'qh-v1.9.0';
+const VERSION = 'qh-v1.9.1';
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
