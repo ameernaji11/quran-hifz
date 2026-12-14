@@ -36,9 +36,32 @@
   <div id="splash"><b>Quran Hifz</b><span>… جارٍ التحميل</span></div>
   <script>
     // Offline support: cache the app after the first visit.
+    // Updates: an app saved to the iPhone home screen is resumed, not
+    // reopened, so it never looked for a new version. Look each time it comes
+    // to the front, and when a new version takes over right then, reload into
+    // it (progress is saved on the phone, so nothing is lost).
     if ('serviceWorker' in navigator) {
+      // Set after the first visit: a new version arriving on the very first
+      // visit (just caching the app) needs no reload.
+      var seenBefore = false;
+      try { seenBefore = localStorage.getItem('qh.seen') === '1'; localStorage.setItem('qh.seen', '1'); } catch (e) {}
+      var shownAt = Date.now();
+      var reloading = false;
       window.addEventListener('load', function () {
-        navigator.serviceWorker.register('qh-sw.js').catch(function () {});
+        navigator.serviceWorker.register('qh-sw.js', { updateViaCache: 'none' }).catch(function () {});
+      });
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState !== 'visible') return;
+        shownAt = Date.now();
+        navigator.serviceWorker.getRegistration().then(function (reg) {
+          if (reg) return reg.update();
+        }).catch(function () {});
+      });
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        // Not on the very first visit, and not in the middle of use.
+        if (!seenBefore || reloading || Date.now() - shownAt > 30000) return;
+        reloading = true;
+        window.location.reload();
       });
     }
     window.addEventListener('flutter-first-frame', function () {
