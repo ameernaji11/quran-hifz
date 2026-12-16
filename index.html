@@ -60,6 +60,12 @@
       navigator.serviceWorker.addEventListener('controllerchange', function () {
         // Not on the very first visit, and not in the middle of use.
         if (!seenBefore || reloading || Date.now() - shownAt > 30000) return;
+        // At most one such reload a minute, so it can never loop.
+        try {
+          var last = +sessionStorage.getItem('qh.reloaded') || 0;
+          if (Date.now() - last < 60000) return;
+          sessionStorage.setItem('qh.reloaded', String(Date.now()));
+        } catch (e) { return; }
         reloading = true;
         window.location.reload();
       });
