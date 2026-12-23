@@ -1,12 +1,12 @@
 // Quran Hifz offline cache (cache-first for this site's own files).
 // Bump VERSION on every release so phones pick up the new build.
-const VERSION = 'qh-v1.9.27';
+const VERSION = 'qh-v1.9.27-2';
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
     caches.open(VERSION).then((c) =>
       // Straight from the server, never the browser's own copy of the old build.
-      c.addAll(['./', 'index.html', 'qh-boot.js', 'flutter_bootstrap.js', 'main.dart.js', 'manifest.json']
+      c.addAll(['./', 'index.html', 'qh-boot.js', 'flutter_bootstrap.js', 'main.dart.js', 'manifest.json', 'assets/emoji.ttf']
         .map((u) => new Request(u, { cache: 'reload' })))
         .catch(() => {})
     )
