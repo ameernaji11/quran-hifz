@@ -1,3 +1,13 @@
+// Moving progress between the old and new addresses (lib/services/move_site.dart):
+// keep what the other address sent for the app, and clean the address bar.
+try {
+  var arrived = location.hash.indexOf('#move=') === 0 ? location.hash.slice(6) : null;
+  var asked = /[?&]move=1(&|$)/.test(location.search);
+  if (arrived) sessionStorage.setItem('qh.move', arrived);
+  if (asked) sessionStorage.setItem('qh.moveAsk', '1');
+  if (arrived || asked) history.replaceState(null, '', location.pathname);
+} catch (e) {}
+
 // Offline support: cache the app after the first visit.
 // Updates: an app saved to the iPhone home screen is resumed, not
 // reopened, so it never looked for a new version. Look each time it comes
