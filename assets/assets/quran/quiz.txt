@@ -1,0 +1,311 @@
+A|كم عدد أركان الإسلام؟|خمسة/ستة/أربعة/سبعة|How many pillars does Islam have?|Five/Six/Four/Seven|b8
+A|كم عدد أركان الإيمان؟|ستة/خمسة/سبعة/أربعة|How many pillars does faith (iman) have?|Six/Five/Seven/Four|m8
+A|ما أول أركان الإسلام؟|الشهادتان/الصلاة/الزكاة/الصوم|What is the first pillar of Islam?|The two testimonies of faith/Prayer/Zakah/Fasting|b8
+A|ما الركن الثاني من أركان الإسلام؟|إقام الصلاة/إيتاء الزكاة/صوم رمضان/حج البيت|What is the second pillar of Islam?|Establishing prayer/Giving zakah/Fasting Ramadan/Hajj|b8
+A|أي هذه من أركان الإيمان؟|الإيمان بالملائكة/بر الوالدين/قيام الليل/صلاة الجماعة|Which of these is a pillar of faith?|Belief in the angels/Kindness to parents/Night prayer/Prayer in congregation|m8 q2:285
+A|أي هذه ليس من أركان الإيمان؟|الصدقة/الإيمان بالقدر/الإيمان بالكتب/الإيمان باليوم الآخر|Which of these is NOT a pillar of faith?|Charity/Belief in the decree/Belief in the books/Belief in the Last Day|m8
+A|ما الإحسان كما عرّفه النبي ﷺ؟|أن تعبد الله كأنك تراه/أن تصوم كل يوم/أن تعطي مالك كله/أن تحج كل عام|How did the Prophet ﷺ define ihsan?|To worship Allah as though you see Him/To fast every day/To give away all your money/To make Hajj every year|b50 m8
+A|من الذي سأل النبي ﷺ عن الإسلام والإيمان والإحسان في صورة رجل؟|جبريل/ميكائيل/إسرافيل/ملك الموت|Who came as a man and asked the Prophet ﷺ about Islam, iman and ihsan?|Jibril/Mika'il/Israfil/The Angel of Death|b50 m8
+A|من المَلَك الموكّل بالوحي؟|جبريل/ميكائيل/مالك/إسرافيل|Which angel brought the revelation?|Jibril/Mika'il/Malik/Israfil|q2:97
+A|من خازن النار من الملائكة؟|مالك/رضوان/ميكائيل/هاروت|Which angel is the keeper of the Fire?|Malik/Ridwan/Mika'il/Harut|q43:77
+A|مِمَّ خُلقت الملائكة؟|من نور/من نار/من طين/من ماء|What were the angels created from?|Light/Fire/Clay/Water|m2996
+A|مِمَّ خُلق الجان؟|من نار/من نور/من طين/من ماء|What were the jinn created from?|Fire/Light/Clay/Water|q55:15
+A|لماذا خلق الله الجن والإنس؟|لعبادته/للعب/لجمع المال/للسفر|Why did Allah create jinn and mankind?|To worship Him/To play/To gather wealth/To travel|q51:56
+A|ما أعظم الذنوب عند الله؟|الشرك بالله/الكذب/السرقة/الغيبة|What is the greatest sin in the sight of Allah?|Associating partners with Him (shirk)/Lying/Stealing/Backbiting|q4:48 b4477
+A|ما معنى «لا إله إلا الله»؟|لا معبود بحق إلا الله/الله أكبر من كل شيء/الحمد لله على كل حال/الله يرزق من يشاء|What does “La ilaha illallah” mean?|None has the right to be worshipped but Allah/Allah is greater than all/Praise be to Allah always/Allah provides for whom He wills|q47:19
+A|على أي نبي أُنزلت التوراة؟|موسى/عيسى/داود/إبراهيم|To which prophet was the Torah revealed?|Musa/Isa/Dawud/Ibrahim|q5:44 q28:43
+A|على أي نبي أُنزل الإنجيل؟|عيسى/موسى/داود/نوح|To which prophet was the Injil (Gospel) revealed?|Isa/Musa/Dawud/Nuh|q57:27
+A|على أي نبي أُنزل الزبور؟|داود/سليمان/عيسى/موسى|To which prophet was the Zabur (Psalms) revealed?|Dawud/Sulayman/Isa/Musa|q17:55
+A|من يعلم الغيب كله؟|الله وحده/الملائكة/الأنبياء/الجن|Who alone knows all of the unseen?|Allah alone/The angels/The prophets/The jinn|q27:65
+A|متى تقوم الساعة؟|لا يعلم وقتها إلا الله/بعد مئة سنة/في شهر رمضان/يعلمه الملائكة|When will the Hour come?|Only Allah knows/In a hundred years/In Ramadan/The angels know|q7:187
+A|كم عدد أبواب الجنة؟|ثمانية/سبعة/خمسة/عشرة|How many gates does Paradise have?|Eight/Seven/Five/Ten|b3257
+A|كم عدد أبواب جهنم؟|سبعة/ثمانية/ستة/عشرة|How many gates does Hell have?|Seven/Eight/Six/Ten|q15:44
+A|ما أعلى الجنة وأوسطها؟|الفردوس/عدن/المأوى/النعيم|What is the highest and best part of Paradise?|Al-Firdaws/Adn/Al-Ma'wa/An-Na'im|b2790
+A|كم اسماً لله من أحصاها دخل الجنة؟|تسعة وتسعون/خمسون/مئة وأربعة عشر/سبعون|How many names of Allah are there of which it is said: whoever learns them enters Paradise?|Ninety-nine/Fifty/One hundred and fourteen/Seventy|b2736
+A|من هم أولو العزم من الرسل؟|نوح وإبراهيم وموسى وعيسى ومحمد/آدم ونوح وهود وصالح ولوط/داود وسليمان وأيوب ويونس وزكريا/إسحاق ويعقوب ويوسف وشعيب وإلياس|Who are best known as the messengers of firm resolve (Ulul-Azm)?|Nuh, Ibrahim, Musa, Isa and Muhammad/Adam, Nuh, Hud, Salih and Lut/Dawud, Sulayman, Ayyub, Yunus and Zakariyya/Ishaq, Ya'qub, Yusuf, Shu'ayb and Ilyas|q33:7
+A|ماذا يفعل المؤمن إذا أصابه خير وإذا أصابه ضر؟|يشكر عند الخير ويصبر عند الضر/يفخر ثم يغضب/يسكت في الحالين/يشكو في الحالين|What does a believer do when good or harm comes?|Thanks Allah for good and is patient in harm/Boasts, then gets angry/Stays silent in both/Complains in both|m2999
+T|ما حكم الوضوء لمن أراد الصلاة وهو محدِث؟|واجب، ولا تصح الصلاة بدونه/مستحب فقط/مباح/مكروه|What is the ruling on wudu for someone without it who wants to pray?|Obligatory: prayer is not valid without it/Only recommended/Neither good nor bad/Disliked|q5:6 b6954
+T|أي هذه الأعضاء يُمسح في الوضوء ولا يُغسل؟|الرأس/الوجه/اليدان/القدمان|Which of these is wiped, not washed, in wudu?|The head/The face/The arms/The feet|q5:6
+T|إلى أين تُغسل اليدان في الوضوء؟|إلى المرفقين/إلى الرسغين/إلى الكتفين/إلى الأصابع|How far are the arms washed in wudu?|Up to and including the elbows/To the wrists/To the shoulders/To the fingers|q5:6
+T|إلى أين تُغسل القدمان في الوضوء؟|إلى الكعبين/إلى الركبتين/إلى الأصابع/إلى نصف الساق وجوباً|How far must the feet be washed in wudu?|Up to and including the ankles/To the knees/To the toes/To mid-shin|q5:6
+T|كم أكثر عدد تُغسل به أعضاء الوضوء في السنة؟|ثلاث مرات/مرتان/خمس مرات/سبع مرات|What is the most times the limbs are washed in wudu according to the Sunnah?|Three/Two/Five/Seven|b159
+T|أي هذه ينقض الوضوء؟|خروج الريح/شرب الماء/الكلام/المشي|Which of these breaks wudu?|Passing wind/Drinking water/Talking/Walking|b137
+T|أي هذه لا ينقض الوضوء؟|التبسّم/البول/الغائط/خروج الريح|Which of these does NOT break wudu?|Smiling/Urinating/Defecating/Passing wind|-
+T|بماذا يتيمم من لم يجد الماء؟|بالتراب الطاهر/بالزيت/بورق الشجر/بالقماش|What is used for tayammum when there is no water?|Clean earth/Oil/Leaves/Cloth|q5:6 q4:43
+T|ماذا يُمسح في التيمم؟|الوجه واليدان/الرأس والقدمان/الوجه والقدمان/الجسم كله|What is wiped in tayammum?|The face and hands/The head and feet/The face and feet/The whole body|q5:6
+T|متى يُشرع التيمم؟|عند فقد الماء أو التضرر باستعماله/كلما أراد الإنسان/في الصيف فقط/يوم الجمعة فقط|When is tayammum allowed?|When there is no water, or using it is harmful/Whenever one likes/Only in summer/Only on Friday|q5:6
+T|من شك هل أحدث وهو متيقن من وضوئه، ماذا يفعل؟|يبقى على وضوئه/يعيد الوضوء وجوباً/يغتسل/يترك الصلاة|Someone is sure of his wudu but doubts whether he broke it. What does he do?|He still has his wudu/He must repeat it/He must bathe/He leaves the prayer|b137 m361
+T|كيف وصف النبي ﷺ ماء البحر؟|هو الطهور ماؤه/لا يُتوضأ به/يُشرب فقط/نجس|How did the Prophet ﷺ describe sea water?|Its water is purifying/Not allowed for wudu/Only for drinking/Impure|a83 t69
+T|ماذا يُقال عند دخول الخلاء؟|اللهم إني أعوذ بك من الخبث والخبائث/غفرانك/الحمد لله/بسم الله أوله وآخره|What is said when entering the toilet?|O Allah, I seek refuge in You from evil and evil ones/I seek Your forgiveness/Praise be to Allah/In the name of Allah at its start and end|b142
+T|ماذا يُقال عند الخروج من الخلاء؟|غفرانك/سبحان الله/أعوذ بالله/الله أكبر|What is said when leaving the toilet?|Ghufranak (I seek Your forgiveness)/Subhanallah/A'udhu billah/Allahu akbar|a30 t7
+T|ما نصف الإيمان (شطره) كما في الحديث؟|الطهور/الصدقة/الصيام/السلام|What is “half of faith” according to the hadith?|Purification/Charity/Fasting/Greeting with salam|m223
+T|ما الذي قال فيه النبي ﷺ: «مطهرة للفم مرضاة للرب»؟|السواك/الماء/التمر/العسل|What did the Prophet ﷺ call “a purification for the mouth, pleasing to the Lord”?|The siwak/Water/Dates/Honey|n5
+T|كم مرة يُغسل الإناء إذا ولغ فيه الكلب؟|سبع مرات/ثلاث مرات/مرة واحدة/عشر مرات|How many times is a vessel washed if a dog licks it?|Seven/Three/Once/Ten|m279 b172
+T|كم مدة المسح على الخفين للمقيم؟|يوم وليلة/ثلاثة أيام/أسبوع/صلاة واحدة|How long may a resident wipe over his leather socks?|One day and night/Three days/A week/One prayer|m276
+T|كم مدة المسح على الخفين للمسافر؟|ثلاثة أيام بلياليها/يوم وليلة/خمسة أيام/شهر|How long may a traveller wipe over his leather socks?|Three days and nights/One day and night/Five days/A month|m276
+T|ما الذي توعّد عليه النبي ﷺ بقوله: «ويل للأعقاب من النار»؟|ترك غسل العقبين في الوضوء/كثرة المشي/لبس الخف/الجري إلى الصلاة|“Woe to the heels from the Fire” was a warning about what?|Leaving the heels unwashed in wudu/Walking a lot/Wearing leather socks/Running to prayer|b60
+T|ما حكم الإسراف في الماء عند الوضوء؟|مكروه منهي عنه/مستحب/واجب/شرط للوضوء|What is the ruling on wasting water in wudu?|Disliked and discouraged/Recommended/Obligatory/A condition of wudu|-
+T|بأي يد يُستنجى؟|باليسرى/باليمنى/بأي منهما دون فرق/باليدين معاً|Which hand is used to clean oneself in the toilet?|The left/The right/Either, no difference/Both|b153
+T|ما حكم غسل الجنابة؟|واجب/مستحب/مباح/مكروه|What is the ruling on ghusl (full bath) after major impurity?|Obligatory/Recommended/Neutral/Disliked|q5:6
+T|ماذا يُستحب أن يقال بعد الوضوء؟|الشهادتان/دعاء السفر/الأذان/التلبية|What is recommended to say after wudu?|The two testimonies of faith/The travel dua/The adhan/The talbiyah|m234
+S|كم عدد الصلوات المفروضة في اليوم والليلة؟|خمس/أربع/ست/ثلاث|How many obligatory prayers are there each day?|Five/Four/Six/Three|b46
+S|كم ركعة في صلاة الفجر المفروضة؟|ركعتان/ثلاث/أربع/ركعة|How many rakahs are in the obligatory Fajr prayer?|Two/Three/Four/One|-
+S|كم ركعة في صلاة المغرب؟|ثلاث/ركعتان/أربع/خمس|How many rakahs are in Maghrib?|Three/Two/Four/Five|-
+S|كم مجموع ركعات الصلوات الخمس المفروضة للمقيم؟|١٧/١٥/٢٠/١٢|How many obligatory rakahs does a resident pray in a day?|17/15/20/12|-
+S|أي هذه شرط لصحة الصلاة؟|استقبال القبلة/دعاء الاستفتاح/رفع اليدين/قول آمين|Which of these is a condition for a valid prayer?|Facing the qiblah/The opening dua/Raising the hands/Saying amin|q2:144
+S|أي هذه من شروط الصلاة؟|ستر العورة/قراءة سورة طويلة/الصلاة في المسجد الحرام/لبس الأبيض|Which of these is a condition of prayer?|Covering the awrah/Reading a long surah/Praying in the Sacred Mosque/Wearing white|q7:31
+S|أي هذه شرط لصحة الصلاة المفروضة؟|دخول وقتها/السواك/الصلاة بنعلين/الجهر بالقراءة|Which of these is a condition of the obligatory prayer?|Its time has begun/Using the siwak/Praying in sandals/Reciting aloud|q4:103
+S|بماذا تبدأ الصلاة؟|تكبيرة الإحرام/التسليم/التشهد/الركوع|What does the prayer begin with?|The opening takbir/The salam/The tashahhud/Bowing|t3 a61
+S|بماذا تنتهي الصلاة؟|التسليم/التكبير/السجود/الدعاء بعد الأذان|What does the prayer end with?|The salam/The takbir/Prostration/The dua after the adhan|t3 a61
+S|أي سورة قال فيها النبي ﷺ: «لا صلاة لمن لم يقرأ» بها؟|الفاتحة/الإخلاص/الفلق/الناس|Which surah must be read: “there is no prayer for the one who does not recite” it?|Al-Fatihah/Al-Ikhlas/Al-Falaq/An-Nas|b756
+S|أي هذه ركن من أركان الصلاة؟|السجود/دعاء الاستفتاح/رفع اليدين/النظر إلى موضع السجود|Which of these is a pillar of the prayer?|Prostration/The opening dua/Raising the hands/Looking at the place of prostration|q22:77
+S|أي هذه من سنن الصلاة لا من أركانها؟|دعاء الاستفتاح/الركوع/السجود/تكبيرة الإحرام|Which of these is a sunnah of the prayer, not a pillar?|The opening dua/Bowing/Prostration/The opening takbir|-
+S|على كم عظم أُمرنا أن نسجد؟|سبعة/خمسة/ثلاثة/تسعة|On how many bones are we ordered to prostrate?|Seven/Five/Three/Nine|b812
+S|ماذا يُقال في الركوع؟|سبحان ربي العظيم/سبحان ربي الأعلى/ربنا ولك الحمد/رب اغفر لي|What is said while bowing (ruku)?|Subhana Rabbiyal-Azim/Subhana Rabbiyal-A'la/Rabbana wa lakal-hamd/Rabbi-ghfir li|m772
+S|ماذا يُقال في السجود؟|سبحان ربي الأعلى/سبحان ربي العظيم/سمع الله لمن حمده/آمين|What is said in prostration (sujud)?|Subhana Rabbiyal-A'la/Subhana Rabbiyal-Azim/Sami'allahu liman hamidah/Amin|m772
+S|متى يكون العبد أقرب ما يكون من ربه؟|وهو ساجد/وهو راكع/وهو قائم/وهو جالس|When is a servant closest to his Lord?|While prostrating/While bowing/While standing/While sitting|m482
+S|أي هذه يُبطل الصلاة؟|الكلام عمداً بغير حاجة الصلاة/البكاء من خشية الله/النظر إلى موضع السجود/إطالة السجود|Which of these invalidates the prayer?|Talking on purpose/Weeping from fear of Allah/Looking at the place of prostration/A long prostration|m537
+S|أي هذه مكروه في الصلاة؟|الالتفات بالرأس لغير حاجة/الخشوع/وضع اليمنى على اليسرى/الاطمئنان|Which of these is disliked in prayer?|Turning the head without need/Humility/Placing the right hand over the left/Being calm|b751
+S|ما حكم الصلاة بحضرة الطعام لمن يشتهيه؟|مكروهة، يبدأ بالطعام/واجبة/أفضل من غيرها/سنة|What about praying when food is served and one is hungry?|Disliked: eat first/Obligatory/Better than otherwise/A sunnah|m560
+S|بكم درجة تفضُل صلاة الجماعة صلاة الفرد؟|سبع وعشرين/عشر/مئة/ثلاث|By how many degrees is prayer in congregation better than praying alone?|Twenty-seven/Ten/A hundred/Three|b645
+S|ما أول ما يُحاسب به العبد يوم القيامة من عمله؟|الصلاة/الزكاة/الصوم/الحج|What deed is a person first questioned about on the Day of Judgement?|Prayer/Zakah/Fasting/Hajj|t413
+S|من نام عن صلاة أو نسيها فماذا يفعل؟|يصليها إذا ذكرها/تسقط عنه/يصليها في اليوم التالي/يتصدق فقط|What does someone do who slept through a prayer or forgot it?|Prays it when he remembers/He no longer owes it/Prays it the next day/Only gives charity|b597
+S|كم ركعة يصلي المسافر الظهرَ قصراً؟|ركعتين/أربعاً/ثلاثاً/ركعة|How many rakahs is Dhuhr when shortened by a traveller?|Two/Four/Three/One|q4:101 b1090
+S|أي صلاة لا تُقصر في السفر؟|المغرب/الظهر/العصر/العشاء|Which prayer is not shortened when travelling?|Maghrib/Dhuhr/Asr/Isha|-
+S|أي صلاة فيها خطبتان قبلها؟|الجمعة/العيد/الظهر/الاستسقاء فقط|Which weekly prayer has two sermons before it?|Jumu'ah/Eid/Dhuhr/Witr|b928
+S|كم ركعة صلاة الجمعة؟|ركعتان/أربع/ثلاث/ست|How many rakahs is the Jumu'ah prayer?|Two/Four/Three/Six|-
+S|هل في صلاة العيد أذان وإقامة؟|لا أذان ولا إقامة/أذان وإقامة/أذان فقط/إقامة فقط|Do the Eid prayers have an adhan and iqamah?|Neither/Both/Only the adhan/Only the iqamah|m886
+S|هل في صلاة الجنازة ركوع وسجود؟|لا ركوع فيها ولا سجود/ركوع فقط/سجود فقط/ركوع وسجود|Does the funeral prayer have bowing and prostration?|Neither/Only bowing/Only prostration/Both|-
+S|كم تكبيرة في صلاة الجنازة؟|أربع/ثلاث/سبع/اثنتان|How many takbirs are in the funeral prayer?|Four/Three/Seven/Two|b1245
+S|ماذا يقول المؤذن في أذان الفجر زيادةً على غيره؟|الصلاة خير من النوم/حي على الفلاح/قد قامت الصلاة/الله أكبر|What is added to the adhan of Fajr?|Prayer is better than sleep/Come to success/The prayer has begun/Allah is the greatest|a500
+S|ما الصلاة الوسطى كما بيّنها النبي ﷺ؟|العصر/الفجر/المغرب/العشاء|Which is the “middle prayer”, as the Prophet ﷺ explained?|Asr/Fajr/Maghrib/Isha|m627
+S|ماذا نفعل إذا سهونا في الصلاة؟|نسجد سجدتين للسهو/نعيد الوضوء/نصوم يوماً/لا شيء أبداً|What do we do when we make a mistake from forgetfulness in prayer?|Two prostrations of forgetfulness/Repeat wudu/Fast a day/Nothing ever|b1232 m571
+S|أي وقت يُنهى فيه عن صلاة النافلة المطلقة؟|عند طلوع الشمس/بعد المغرب/في الضحى/في آخر الليل|When is general voluntary prayer forbidden?|As the sun is rising/After Maghrib/In mid-morning/In the last part of the night|m831
+S|كم ركعة الوتر على أقله؟|ركعة واحدة/ركعتان/أربع/ست|What is the least number of rakahs for witr?|One/Two/Four/Six|m752 b990
+F|في أي شهر فُرض صيامه على المسلمين؟|رمضان/شعبان/محرم/شوال|Which month are Muslims obliged to fast?|Ramadan/Sha'ban/Muharram/Shawwal|q2:185
+F|متى يبدأ الصيام كل يوم؟|من طلوع الفجر/من شروق الشمس/من منتصف الليل/من الظهر|When does each day's fast begin?|At dawn (Fajr)/At sunrise/At midnight/At noon|q2:187
+F|متى ينتهي صيام اليوم؟|عند غروب الشمس/عند العشاء/عند العصر/عند ظهور النجوم|When does the day's fast end?|At sunset/At Isha/At Asr/When the stars appear|q2:187 b1954
+F|من أكل أو شرب ناسياً وهو صائم فماذا عليه؟|يُتم صومه ولا شيء عليه/يقضي يوماً/يطعم ستين مسكيناً/يصوم شهرين|What if a fasting person eats or drinks by forgetting?|He completes his fast and owes nothing/Makes up a day/Feeds sixty poor people/Fasts two months|b1933
+F|أي هذه يُبطل الصوم؟|الأكل عمداً/الاستحمام/النوم/السواك|Which of these breaks the fast?|Eating on purpose/Bathing/Sleeping/Using the siwak|q2:187
+F|أي هذه لا يُبطل الصوم؟|الاستحمام/الأكل عمداً/الشرب عمداً/تعمد القيء|Which of these does NOT break the fast?|Bathing/Eating on purpose/Drinking on purpose/Vomiting on purpose|b1925 a2380
+F|بماذا كان النبي ﷺ يبدأ فطره؟|رطبات أو تمرات أو ماء/لحم/خبز/لبن وعسل|What did the Prophet ﷺ break his fast with?|Fresh dates, dry dates or water/Meat/Bread/Milk and honey|t696
+F|ما الباب الذي يدخل منه الصائمون الجنة؟|الريّان/باب الصلاة/باب الجهاد/باب الصدقة|Through which gate of Paradise do those who fast enter?|Ar-Rayyan/The gate of prayer/The gate of jihad/The gate of charity|b1896
+F|ما الذي قال فيه النبي ﷺ: «تسحروا فإن في … بركة»؟|السَّحور/الفطور/التمر/الماء|“Have …, for there is blessing in it.” What is it?|The pre-dawn meal (suhur)/Iftar/Dates/Water|b1923
+F|أي ليلة خير من ألف شهر؟|ليلة القدر/ليلة العيد/ليلة الجمعة/أول ليلة من رمضان|Which night is better than a thousand months?|Laylat al-Qadr/The night of Eid/Friday night/The first night of Ramadan|q97:3
+F|أين تُلتمس ليلة القدر؟|في الوتر من العشر الأواخر من رمضان/في أول رمضان/في منتصف شعبان/في عشر ذي الحجة|When is Laylat al-Qadr to be sought?|On the odd nights of the last ten of Ramadan/At the start of Ramadan/In mid-Sha'ban/In the ten days of Dhul-Hijjah|b2017
+F|من أتبع رمضان ستاً من شوال فكأنما…|صام الدهر/صام شهراً/حج حجة/صام يومين|Fasting Ramadan and then six days of Shawwal is like…|Fasting for a lifetime/Fasting a month/Making Hajj/Fasting two days|m1164
+F|أي يوم يكفّر صيامه السنة الماضية والباقية؟|يوم عرفة لغير الحاج/يوم الجمعة/أول محرم/يوم الاثنين|Fasting which day expiates the past and coming year?|The day of Arafah (for those not on Hajj)/Friday/The first of Muharram/Monday|m1162
+F|أي يوم يكفّر صيامه السنة الماضية؟|عاشوراء/أول رجب/نصف شعبان/أول شوال|Fasting which day expiates the past year?|Ashura/The first of Rajab/Mid-Sha'ban/The first of Shawwal|m1162
+F|أي يوم يحرم صيامه؟|يوم عيد الفطر/يوم الاثنين/يوم عرفة لغير الحاج/يوم عاشوراء|On which day is fasting forbidden?|Eid al-Fitr/Monday/Arafah, for those not on Hajj/Ashura|b1991
+F|من يُرخَّص له في الفطر في رمضان ثم يقضي؟|المريض والمسافر/الغني/الطالب/التاجر|Who may break the fast in Ramadan and make it up later?|The sick and the traveller/The rich/The student/The merchant|q2:184
+F|كم فرحة للصائم كما في الحديث؟|فرحتان/ثلاث/واحدة/أربع|How many joys does a fasting person have, according to the hadith?|Two/Three/One/Four|b1904
+F|ما الصيام المستحب من كل شهر؟|ثلاثة أيام/عشرون يوماً/الشهر كله/خمسة عشر يوماً وجوباً|How many days a month did the Prophet ﷺ advise fasting?|Three days/Twenty days/The whole month/Fifteen, as a duty|b1178
+F|أي يومين في الأسبوع يُستحب صيامهما؟|الاثنين والخميس/السبت والأحد/الجمعة والسبت/الثلاثاء والأربعاء|Which two weekdays are recommended for fasting?|Monday and Thursday/Saturday and Sunday/Friday and Saturday/Tuesday and Wednesday|t745
+F|ما أحب الصيام إلى الله؟|صيام داود: يوم ويوم/صيام كل يوم/صيام يوم في السنة/صيام الجمعة وحدها|Which voluntary fast is most beloved to Allah?|The fast of Dawud: every other day/Every day/One day a year/Only Fridays|b1131
+F|ما حكم الوصال (صوم يومين دون فطر بينهما)؟|منهي عنه/واجب/مستحب للجميع/شرط|What is the ruling on joining two days of fasting without eating at night?|Forbidden to us/Obligatory/Recommended for all/A condition|b1962
+F|من غفر له ما تقدم من ذنبه كما في الحديث؟|من صام رمضان إيماناً واحتساباً/من صام ليراه الناس/من نام في رمضان/من أفطر مبكراً|Whose past sins are forgiven, according to the hadith?|One who fasts Ramadan with faith, hoping for reward/One who fasts to be seen/One who sleeps in Ramadan/One who breaks the fast early|b38
+Z|كم مقدار زكاة المال (النقود)؟|٢,٥٪ (ربع العشر)/١٠٪/٥٪/٢٠٪|How much is the zakah on money?|2.5%/10%/5%/20%|a1573
+Z|كم نصاب الذهب للزكاة تقريباً؟|٨٥ غراماً/١٠ غرامات/٥٠٠ غرام/كيلوغرام|About how much gold must one own before zakah is due?|85 grams/10 grams/500 grams/1 kilogram|a1573
+Z|كم المدة التي يجب أن تمر على المال ليُزكّى؟|سنة هجرية/شهر/ستة أشهر/سنتان|How long must savings be held before zakah is due?|One lunar year/One month/Six months/Two years|a1573
+Z|كم صنفاً تُصرف لهم الزكاة؟|ثمانية/خمسة/أربعة/عشرة|How many groups of people can receive zakah?|Eight/Five/Four/Ten|q9:60
+Z|أي هؤلاء من أصناف الزكاة الثمانية؟|الفقراء والمساكين/الأغنياء/التجار الرابحون/الملوك|Who is among the eight groups for zakah?|The poor and needy/The rich/Wealthy traders/Kings|q9:60
+Z|كم مقدار زكاة الفطر عن كل شخص؟|صاع من طعام/نصف كيلو من ذهب/عُشر المال/صاعان من عسل|How much is zakat al-fitr for each person?|One sa' of food/Half a kilo of gold/A tenth of one's money/Two sa' of honey|b1503
+Z|متى تؤدى زكاة الفطر؟|قبل خروج الناس إلى صلاة العيد/بعد العيد بشهر/في محرم/يوم عرفة|When should zakat al-fitr be given?|Before people go out to the Eid prayer/A month after Eid/In Muharram/On the day of Arafah|b1503
+Z|كم زكاة الزرع الذي سقته السماء؟|العُشر/ربع العشر/الخُمس/النصف|How much is the zakah on crops watered by rain?|One tenth/2.5%/One fifth/Half|b1483
+Z|ماذا تفعل الصدقة بالمال؟|لا تنقصه/تنقصه كثيراً/تمحوه/تجعله حراماً|What does charity do to wealth?|It does not decrease it/It cuts it a lot/It wipes it out/It makes it unlawful|m2588
+Z|أي اليدين خير؟|اليد العليا المعطية/اليد السفلى الآخذة/كلتاهما سواء/اليد الممسكة|Which hand is better?|The upper hand that gives/The lower hand that takes/Both the same/The hand that withholds|b1429
+Z|بماذا شبّه القرآن الصدقة في سبيل الله؟|حبة أنبتت سبع سنابل/نهر يجري/جبل عالٍ/نجم في السماء|What does the Quran compare spending in Allah's way to?|A grain that grows seven ears/A flowing river/A high mountain/A star in the sky|q2:261
+Z|ما الذي يُبطل ثواب الصدقة؟|المنّ والأذى/الإسرار بها/قلّتها/إعطاؤها لقريب|What cancels the reward of charity?|Reminding of it and hurting the receiver/Giving in secret/Giving little/Giving to a relative|q2:264
+Z|أي هذه صدقة كما في الحديث؟|تبسّمك في وجه أخيك/الغضب/الإسراف/النوم الطويل|Which of these is charity according to the hadith?|Smiling at your brother/Getting angry/Wasting/Sleeping long|t1956
+Z|ماذا يبقى من عمل الإنسان بعد موته؟|صدقة جارية وعلم يُنتفع به وولد صالح يدعو له/ماله كله/بيته/ثيابه|What of a person's deeds continues after death?|Ongoing charity, useful knowledge and a righteous child's dua/All his money/His house/His clothes|m1631
+Z|ما اسم الزيادة المحرَّمة على الدَّين؟|الربا/الزكاة/الهدية/البيع|What is the forbidden increase taken on a loan called?|Riba (usury)/Zakah/A gift/A sale|q2:275
+Z|من أولى الناس بالصدقة مع أجر الصلة؟|القريب المحتاج/الغني الغريب/التاجر/من يطلب الشهرة|Charity to whom also earns the reward of keeping family ties?|A needy relative/A rich stranger/A trader/One seeking fame|t658
+H|كم مرة يجب الحج في العمر على المستطيع؟|مرة واحدة/كل سنة/كل خمس سنوات/ثلاث مرات|How many times in life is Hajj a duty for one who is able?|Once/Every year/Every five years/Three times|m1337
+H|كم شوطاً في الطواف؟|سبعة/خمسة/ثلاثة/عشرة|How many rounds are there in tawaf?|Seven/Five/Three/Ten|m1218
+H|كم شوطاً في السعي بين الصفا والمروة؟|سبعة/أربعة/ستة/تسعة|How many laps are there in sa'i between Safa and Marwah?|Seven/Four/Six/Nine|b1645
+H|من أين يبدأ السعي؟|من الصفا/من المروة/من زمزم/من المقام|Where does sa'i begin?|At Safa/At Marwah/At Zamzam/At the Maqam|m1218 q2:158
+H|من أين يبدأ الطواف؟|من الحجر الأسود/من الركن اليماني/من باب الكعبة/من المقام|Where does tawaf begin?|At the Black Stone/At the Yemeni Corner/At the Ka'bah's door/At the Maqam|m1218
+H|أين تكون الكعبة ممن يطوف حولها؟|عن يساره/عن يمينه/أمامه/خلفه|On which side is the Ka'bah during tawaf?|On the left/On the right/In front/Behind|m1218
+H|في أي يوم الوقوف بعرفة؟|٩ ذو الحجة/٨ ذو الحجة/١٠ ذو الحجة/١ شوال|On what date is the standing at Arafah?|9 Dhul-Hijjah/8 Dhul-Hijjah/10 Dhul-Hijjah/1 Shawwal|m1218
+H|ما الركن الذي قال فيه النبي ﷺ: «الحج …»؟|عرفة/الطواف/السعي/الرمي|The Prophet ﷺ said: “Hajj is …”|Arafah/Tawaf/Sa'i/The stoning|t889
+H|كم حصاة تُرمى بها جمرة العقبة يوم النحر؟|سبع/ثلاث/عشر/خمس|How many pebbles are thrown at Jamrat al-Aqabah on the day of sacrifice?|Seven/Three/Ten/Five|b1748
+H|ما أول كلمات التلبية؟|لبيك اللهم لبيك/سبحان الله وبحمده/الحمد لله رب العالمين/أستغفر الله|How does the talbiyah begin?|Labbayk Allahumma labbayk/Subhanallahi wa bihamdih/Alhamdu lillahi rabbil-alamin/Astaghfirullah|b1549
+H|أي هذه من محظورات الإحرام؟|التطيّب بعد الإحرام/شرب الماء/لبس النعلين/التلبية|Which of these is forbidden in ihram?|Putting on perfume/Drinking water/Wearing sandals/Saying the talbiyah|b1838
+H|ما ميقات أهل المدينة؟|ذو الحليفة/الجحفة/يلملم/قرن المنازل|What is the miqat for the people of Madinah?|Dhul-Hulayfah/Al-Juhfah/Yalamlam/Qarn al-Manazil|b1524
+H|ما ميقات أهل الشام؟|الجحفة/ذو الحليفة/يلملم/قرن المنازل|What is the miqat for the people of Sham (Syria)?|Al-Juhfah/Dhul-Hulayfah/Yalamlam/Qarn al-Manazil|b1524
+H|ما ميقات أهل اليمن؟|يلملم/الجحفة/ذو الحليفة/ذات عرق|What is the miqat for the people of Yemen?|Yalamlam/Al-Juhfah/Dhul-Hulayfah/Dhat Irq|b1524
+H|ما أنواع النسك في الحج؟|تمتع وقران وإفراد/فرض ونفل ووتر/قصير وطويل ومتوسط/طواف وسعي ورمي|What are the three ways to perform Hajj?|Tamattu', qiran and ifrad/Fard, nafl and witr/Short, long and medium/Tawaf, sa'i and stoning|b1562
+H|ما جزاء الحج المبرور؟|الجنة/المال/طول العمر/الشهرة|What is the reward of an accepted Hajj?|Paradise/Wealth/Long life/Fame|b1773
+H|بماذا تعدل العمرة في رمضان؟|حجة/صيام شهر/عمرتين/صلاة ليلة|What does an Umrah in Ramadan equal?|A Hajj/A month's fasting/Two Umrahs/A night of prayer|b1782
+H|أين يبيت الحاج ليلة العاشر من ذي الحجة؟|مزدلفة/عرفة/مكة/المدينة|Where does the pilgrim spend the night before the 10th of Dhul-Hijjah?|Muzdalifah/Arafah/Makkah/Madinah|m1218
+H|ما آخر ما يفعله الحاج قبل مغادرة مكة؟|طواف الوداع/رمي الجمرات/الوقوف بعرفة/المبيت بمنى|What is the pilgrim's last act before leaving Makkah?|The farewell tawaf/Stoning the pillars/Standing at Arafah/Staying in Mina|b1755
+H|ما يوم التروية؟|٨ ذو الحجة/٩ ذو الحجة/١٠ ذو الحجة/١٣ ذو الحجة|Which date is the day of Tarwiyah?|8 Dhul-Hijjah/9 Dhul-Hijjah/10 Dhul-Hijjah/13 Dhul-Hijjah|m1218
+H|بماذا يتحلل المعتمر من إحرامه بعد السعي؟|الحلق أو التقصير/شرب زمزم/الطواف مرة أخرى/النوم|How does one leave ihram after the sa'i of Umrah?|By shaving or shortening the hair/By drinking Zamzam/By another tawaf/By sleeping|b1731
+H|من الذي بنى الكعبة مع أبيه إبراهيم؟|إسماعيل/إسحاق/يعقوب/يوسف|Who raised the Ka'bah with his father Ibrahim?|Isma'il/Ishaq/Ya'qub/Yusuf|q2:127
+H|من التي سعت بين الصفا والمروة تبحث عن الماء؟|هاجر/سارة/مريم/آسية|Who ran between Safa and Marwah searching for water?|Hajar/Sarah/Maryam/Asiyah|b3364
+R|في أي مدينة وُلد النبي ﷺ؟|مكة/المدينة/الطائف/القدس|In which city was the Prophet ﷺ born?|Makkah/Madinah/Ta'if/Jerusalem|-
+R|ما اسم والد النبي ﷺ؟|عبد الله/عبد المطلب/أبو طالب/هاشم|What was the name of the Prophet's ﷺ father?|Abdullah/Abdul-Muttalib/Abu Talib/Hashim|-
+R|ما اسم والدة النبي ﷺ؟|آمنة بنت وهب/حليمة السعدية/خديجة بنت خويلد/فاطمة بنت أسد|What was the name of the Prophet's ﷺ mother?|Aminah bint Wahb/Halimah as-Sa'diyyah/Khadijah bint Khuwaylid/Fatimah bint Asad|-
+R|من مرضعة النبي ﷺ من بني سعد؟|حليمة السعدية/أم أيمن/آمنة/صفية|Who nursed the Prophet ﷺ among Banu Sa'd?|Halimah as-Sa'diyyah/Umm Ayman/Aminah/Safiyyah|-
+R|من كفل النبي ﷺ بعد وفاة جده؟|عمه أبو طالب/عمه العباس/عمه حمزة/عمه أبو لهب|Who cared for the Prophet ﷺ after his grandfather died?|His uncle Abu Talib/His uncle al-Abbas/His uncle Hamzah/His uncle Abu Lahab|-
+R|كم كان عمر النبي ﷺ حين نزل عليه الوحي؟|أربعون سنة/خمس وعشرون/ثلاثون/خمسون|How old was the Prophet ﷺ when revelation came?|Forty/Twenty-five/Thirty/Fifty|b3851
+R|في أي غار نزل الوحي أول مرة؟|غار حراء/غار ثور/غار الكهف/غار أحد|In which cave did revelation first come?|The cave of Hira/The cave of Thawr/The cave of the Sleepers/A cave at Uhud|b3
+R|في أي غار اختبأ النبي ﷺ وأبو بكر في الهجرة؟|غار ثور/غار حراء/غار بدر/غار الطائف|In which cave did the Prophet ﷺ and Abu Bakr hide during the Hijrah?|Thawr/Hira/Badr/Ta'if|b3905
+R|من أول زوجات النبي ﷺ؟|خديجة بنت خويلد/عائشة بنت أبي بكر/حفصة بنت عمر/سودة بنت زمعة|Who was the Prophet's ﷺ first wife?|Khadijah bint Khuwaylid/Aishah bint Abi Bakr/Hafsah bint Umar/Sawdah bint Zam'ah|-
+R|ما أول ما نزل من القرآن؟|اقرأ باسم ربك الذي خلق/الحمد لله رب العالمين/قل هو الله أحد/يا أيها المدثر|What was the first part of the Quran revealed?|“Read, in the name of your Lord who created”/“Praise be to Allah, Lord of the worlds”/“Say: He is Allah, One”/“O you wrapped in your cloak”|b3 q96:1
+R|إلى أي بلد كانت الهجرة الأولى للمسلمين؟|الحبشة/المدينة/مصر/اليمن|To which land did the Muslims first migrate?|Abyssinia/Madinah/Egypt/Yemen|b3876
+R|ماذا كان اسم المدينة المنورة قبل الهجرة؟|يثرب/بكة/تبوك/خيبر|What was Madinah called before the Hijrah?|Yathrib/Bakkah/Tabuk/Khaybar|q33:13
+R|ما أول مسجد بُني في الإسلام بعد الهجرة؟|مسجد قباء/المسجد النبوي/مسجد القبلتين/المسجد الأقصى|What was the first mosque built after the Hijrah?|Quba Mosque/The Prophet's Mosque/The Mosque of Two Qiblahs/Al-Aqsa|b3906
+R|ما الناقة التي ركبها النبي ﷺ في حجة الوداع؟|القصواء/البُراق/دُلدل/ذات النطاقين|What was the name of the camel the Prophet ﷺ rode in the Farewell Hajj?|Al-Qaswa/Al-Buraq/Duldul/Dhat an-Nitaqayn|m1218
+R|في أي سنة هجرية وقعت غزوة بدر؟|الثانية/الأولى/الثالثة/الخامسة|In which year of Hijrah was the battle of Badr?|The 2nd/The 1st/The 3rd/The 5th|-
+R|في أي سنة هجرية وقعت غزوة أحد؟|الثالثة/الثانية/الخامسة/الثامنة|In which year of Hijrah was the battle of Uhud?|The 3rd/The 2nd/The 5th/The 8th|-
+R|من أشار بحفر الخندق في غزوة الأحزاب كما في كتب السيرة؟|سلمان الفارسي/خالد بن الوليد/أبو بكر الصديق/بلال بن رباح|According to the seerah books, who suggested digging the trench?|Salman al-Farisi/Khalid ibn al-Walid/Abu Bakr as-Siddiq/Bilal ibn Rabah|-
+R|في أي سنة هجرية فُتحت مكة؟|الثامنة/السادسة/العاشرة/الثالثة|In which year of Hijrah was Makkah conquered?|The 8th/The 6th/The 10th/The 3rd|-
+R|في أي سنة هجرية كان صلح الحديبية؟|السادسة/الثامنة/الثانية/العاشرة|In which year of Hijrah was the Treaty of Hudaybiyah?|The 6th/The 8th/The 2nd/The 10th|-
+R|كم سنة بقي النبي ﷺ في مكة بعد البعثة كما في حديث ابن عباس؟|ثلاث عشرة سنة/خمس سنوات/عشرين سنة/سنتين|How long did the Prophet ﷺ stay in Makkah after prophethood, as Ibn Abbas narrated?|13 years/5 years/20 years/2 years|b3851
+R|كم كان عمر النبي ﷺ حين توفي؟|ثلاث وستون سنة/ستون/سبعون/خمس وخمسون|How old was the Prophet ﷺ when he died?|63/60/70/55|b3536
+R|أين دُفن النبي ﷺ؟|في حجرة عائشة بالمدينة/في البقيع/في مكة/في أحد|Where was the Prophet ﷺ buried?|In Aishah's room in Madinah/In al-Baqi'/In Makkah/At Uhud|b1389
+R|إلى أين أُسري بالنبي ﷺ من المسجد الحرام؟|المسجد الأقصى/المسجد النبوي/مسجد قباء/جبل الطور|Where was the Prophet ﷺ taken by night from the Sacred Mosque?|Al-Aqsa Mosque/The Prophet's Mosque/Quba Mosque/Mount Tur|q17:1
+R|ما الذي فُرض على النبي ﷺ وأمته في المعراج؟|الصلوات الخمس/الحج/صوم رمضان/الأذان|What was made obligatory on the night of the Mi'raj?|The five prayers/Hajj/Fasting Ramadan/The adhan|b349
+R|من آخى النبي ﷺ بينهم في المدينة؟|المهاجرون والأنصار/قريش والروم/أهل مكة والطائف/اليهود والنصارى|Whom did the Prophet ﷺ join as brothers in Madinah?|The Muhajirun and the Ansar/Quraysh and the Romans/The people of Makkah and Ta'if/The Jews and Christians|b3780
+R|كم كان عدد المسلمين في بدر تقريباً؟|ثلاثمئة وبضعة عشر/ألف/ثلاثة آلاف/خمسون|About how many Muslims were at Badr?|A little over 310/1,000/3,000/50|b3957
+R|نحو أي قبلة كان المسلمون يصلون في أول الأمر بالمدينة؟|بيت المقدس/اليمن/الكعبة/جبل أحد|Which way did the Muslims first face in prayer in Madinah?|Jerusalem/Yemen/The Ka'bah/Mount Uhud|b40
+R|بماذا عُرف النبي ﷺ بين قومه قبل البعثة؟|الأمانة والصدق/نظم الشعر/السحر/الكهانة|What was the Prophet ﷺ known for among his people before prophethood?|Honesty and trustworthiness/Poetry/Magic/Fortune-telling|-
+P|من أبو البشر؟|آدم/نوح/إبراهيم/إدريس|Who is the father of mankind?|Adam/Nuh/Ibrahim/Idris|q7:189 q2:30
+P|من النبي الذي صنع السفينة؟|نوح/يونس/موسى/هود|Which prophet built the ark?|Nuh/Yunus/Musa/Hud|q11:37
+P|كم لبث نوح في قومه؟|ألف سنة إلا خمسين/مئة سنة/خمسمئة سنة/ألفي سنة|How long did Nuh stay among his people?|A thousand years less fifty/100 years/500 years/2,000 years|q29:14
+P|من النبي الذي التقمه الحوت؟|يونس/نوح/موسى/أيوب|Which prophet was swallowed by the great fish?|Yunus/Nuh/Musa/Ayyub|q37:142
+P|من النبي الذي أُلقي في النار فكانت برداً وسلاماً؟|إبراهيم/موسى/لوط/صالح|Which prophet was thrown into a fire that became cool and safe?|Ibrahim/Musa/Lut/Salih|q21:69
+P|من النبي الذي كلمه الله تكليماً؟|موسى/عيسى/يوسف/زكريا|To which prophet does the Quran say Allah spoke directly?|Musa/Isa/Yusuf/Zakariyya|q4:164
+P|من النبي الذي سُخرت له الريح والجن وعُلّم منطق الطير؟|سليمان/داود/إدريس/إلياس|Which prophet was given the wind, the jinn and the speech of birds?|Sulayman/Dawud/Idris/Ilyas|q27:16 q38:36
+P|من النبي الذي أُلين له الحديد؟|داود/سليمان/نوح/شعيب|For which prophet was iron made soft?|Dawud/Sulayman/Nuh/Shu'ayb|q34:10
+P|من النبي الذي ألقاه إخوته في البئر؟|يوسف/يعقوب/إسحاق/هارون|Which prophet was thrown into a well by his brothers?|Yusuf/Ya'qub/Ishaq/Harun|q12:15
+P|من والد يوسف؟|يعقوب/إسحاق/إبراهيم/إسماعيل|Who was the father of Yusuf?|Ya'qub/Ishaq/Ibrahim/Isma'il|q12:4 q12:6
+P|إلى أي قوم أُرسل هود؟|عاد/ثمود/مدين/سبأ|To which people was Hud sent?|Aad/Thamud/Madyan/Saba|q11:50
+P|إلى أي قوم أُرسل صالح؟|ثمود/عاد/مدين/قوم تبع|To which people was Salih sent?|Thamud/Aad/Madyan/The people of Tubba|q11:61
+P|إلى أي قوم أُرسل شعيب؟|مدين/ثمود/عاد/بني إسرائيل|To which people was Shu'ayb sent?|Madyan/Thamud/Aad/The Children of Israel|q11:84
+P|ما آية صالح لقومه؟|الناقة/العصا/المائدة/الطوفان|What was the sign given to Salih's people?|The she-camel/The staff/The table of food/The flood|q11:64
+P|ماذا صارت عصا موسى حين ألقاها؟|حية تسعى/شجرة/سيفاً/حجراً|What did Musa's staff become when he threw it?|A moving snake/A tree/A sword/A stone|q20:20
+P|من أخو موسى الذي كان نبياً معه؟|هارون/يوشع/داود/يحيى|Which brother of Musa was a prophet with him?|Harun/Yusha/Dawud/Yahya|q19:53
+P|من أم عيسى عليه السلام؟|مريم/آسية/سارة/هاجر|Who was the mother of Isa?|Maryam/Asiyah/Sarah/Hajar|q19:34
+P|من والد يحيى؟|زكريا/عمران/داود/إلياس|Who was the father of Yahya?|Zakariyya/Imran/Dawud/Ilyas|q19:7
+P|من النبي المعروف بصبره على البلاء والمرض؟|أيوب/سليمان/إدريس/هارون|Which prophet is known for patience in illness and hardship?|Ayyub/Sulayman/Idris/Harun|q21:83 q38:44
+P|من خاتم الأنبياء؟|محمد ﷺ/عيسى/موسى/إبراهيم|Who is the last of the prophets?|Muhammad ﷺ/Isa/Musa/Ibrahim|q33:40
+P|كم نبياً ورسولاً ذُكر باسمه في القرآن؟|٢٥/١٠/٤٠/٩٩|How many prophets are named in the Quran?|25/10/40/99|-
+P|من النبي الذي اتخذه الله خليلاً في سورة النساء؟|إبراهيم/موسى/عيسى/آدم|Which prophet does Surah An-Nisa say Allah took as a close friend (khalil)?|Ibrahim/Musa/Isa/Adam|q4:125
+P|من النبي الذي أُمر بذبح ابنه ففداه الله بذبح عظيم؟|إبراهيم/يعقوب/زكريا/داود|Which prophet was tested with sacrificing his son, whom Allah ransomed?|Ibrahim/Ya'qub/Zakariyya/Dawud|q37:102 q37:107
+P|من الذي أغرقه الله في البحر وهو يطارد موسى؟|فرعون/قارون/هامان وحده/النمرود|Whom did Allah drown in the sea as he chased Musa?|Pharaoh/Qarun/Haman alone/Nimrod|q10:90
+P|من الذي خسف الله به وبداره الأرض؟|قارون/فرعون/أبو لهب/السامري|Whom did Allah make the earth swallow with his house?|Qarun/Pharaoh/Abu Lahab/As-Samiri|q28:81
+P|من الذي صنع العجل لبني إسرائيل؟|السامري/هارون/قارون/هامان|Who made the calf for the Children of Israel?|As-Samiri/Harun/Qarun/Haman|q20:87
+P|من الملكة التي أسلمت مع سليمان؟|ملكة سبأ/امرأة فرعون/امرأة العزيز/أم موسى|Which queen submitted to Allah with Sulayman?|The queen of Saba (Sheba)/Pharaoh's wife/The wife of al-Aziz/The mother of Musa|q27:44
+P|ما الطائر الذي جاء سليمان بخبر سبأ؟|الهدهد/الغراب/الحمامة/النسر|Which bird brought Sulayman news of Saba?|The hoopoe/The crow/The dove/The eagle|q27:20
+P|ما الطائر الذي أرى ابن آدم كيف يدفن أخاه؟|الغراب/الهدهد/الصقر/الحمامة|Which bird showed the son of Adam how to bury his brother?|The crow/The hoopoe/The falcon/The dove|q5:31
+C|من أول الخلفاء الراشدين؟|أبو بكر الصديق/عمر بن الخطاب/عثمان بن عفان/علي بن أبي طالب|Who was the first rightly guided caliph?|Abu Bakr as-Siddiq/Umar ibn al-Khattab/Uthman ibn Affan/Ali ibn Abi Talib|b3668
+C|من ثاني الخلفاء الراشدين؟|عمر بن الخطاب/عثمان بن عفان/علي بن أبي طالب/أبو بكر الصديق|Who was the second rightly guided caliph?|Umar ibn al-Khattab/Uthman ibn Affan/Ali ibn Abi Talib/Abu Bakr as-Siddiq|b3700
+C|من ثالث الخلفاء الراشدين؟|عثمان بن عفان/علي بن أبي طالب/عمر بن الخطاب/معاوية بن أبي سفيان|Who was the third rightly guided caliph?|Uthman ibn Affan/Ali ibn Abi Talib/Umar ibn al-Khattab/Mu'awiyah ibn Abi Sufyan|b3700
+C|من رابع الخلفاء الراشدين؟|علي بن أبي طالب/عثمان بن عفان/الزبير بن العوام/طلحة بن عبيد الله|Who was the fourth rightly guided caliph?|Ali ibn Abi Talib/Uthman ibn Affan/Az-Zubayr ibn al-Awwam/Talhah ibn Ubaydillah|-
+C|من لقّبه المسلمون بذي النورين؟|عثمان بن عفان/علي بن أبي طالب/أبو عبيدة/عمر بن الخطاب|Who is known as Dhun-Nurayn (of the two lights)?|Uthman ibn Affan/Ali ibn Abi Talib/Abu Ubaydah/Umar ibn al-Khattab|-
+C|من لُقّب بالفاروق؟|عمر بن الخطاب/أبو بكر الصديق/خالد بن الوليد/سعد بن أبي وقاص|Who is known as al-Faruq?|Umar ibn al-Khattab/Abu Bakr as-Siddiq/Khalid ibn al-Walid/Sa'd ibn Abi Waqqas|-
+C|من أمين هذه الأمة؟|أبو عبيدة بن الجراح/بلال بن رباح/معاذ بن جبل/أنس بن مالك|Who is “the trustworthy one of this nation”?|Abu Ubaydah ibn al-Jarrah/Bilal ibn Rabah/Mu'adh ibn Jabal/Anas ibn Malik|b4382
+C|من سمّاه النبي ﷺ سيفاً من سيوف الله؟|خالد بن الوليد/حمزة بن عبد المطلب/علي بن أبي طالب/سعد بن معاذ|Whom did the Prophet ﷺ call “a sword from the swords of Allah”?|Khalid ibn al-Walid/Hamzah ibn Abdul-Muttalib/Ali ibn Abi Talib/Sa'd ibn Mu'adh|b3757
+C|من مؤذن النبي ﷺ الذي كان عبداً فأعتقه أبو بكر؟|بلال بن رباح/ابن أم مكتوم/أبو محذورة/زيد بن حارثة|Which muadhin of the Prophet ﷺ was a slave freed by Abu Bakr?|Bilal ibn Rabah/Ibn Umm Maktum/Abu Mahdhurah/Zayd ibn Harithah|b3754
+C|من حواريّ النبي ﷺ؟|الزبير بن العوام/طلحة بن عبيد الله/أبو ذر/عمار بن ياسر|Who was the Prophet's ﷺ disciple (hawari)?|Az-Zubayr ibn al-Awwam/Talhah ibn Ubaydillah/Abu Dharr/Ammar ibn Yasir|b2846
+C|من الذي اهتز عرش الرحمن لموته؟|سعد بن معاذ/سعد بن عبادة/جعفر بن أبي طالب/مصعب بن عمير|At whose death did the Throne of the Most Merciful shake?|Sa'd ibn Mu'adh/Sa'd ibn Ubadah/Ja'far ibn Abi Talib/Mus'ab ibn Umayr|b3803
+C|من سيدا شباب أهل الجنة؟|الحسن والحسين/أبو بكر وعمر/بلال وعمار/أنس وجابر|Who are the leaders of the youth of Paradise?|Al-Hasan and al-Husayn/Abu Bakr and Umar/Bilal and Ammar/Anas and Jabir|t3768
+C|من سيدة نساء أهل الجنة من بنات النبي ﷺ؟|فاطمة/زينب/رقية/أم كلثوم|Which daughter of the Prophet ﷺ is the leader of the women of Paradise?|Fatimah/Zaynab/Ruqayyah/Umm Kulthum|b3624
+C|من صاحب النبي ﷺ في الغار؟|أبو بكر الصديق/عمر بن الخطاب/علي بن أبي طالب/زيد بن حارثة|Who was with the Prophet ﷺ in the cave?|Abu Bakr as-Siddiq/Umar ibn al-Khattab/Ali ibn Abi Talib/Zayd ibn Harithah|q9:40 b3653
+C|من الصحابي الوحيد الذي ذُكر اسمه في القرآن؟|زيد/أبو بكر/عمر/بلال|Which companion is the only one named in the Quran?|Zayd/Abu Bakr/Umar/Bilal|q33:37
+C|من أكثر الصحابة رواية للحديث؟|أبو هريرة/أبو بكر/عثمان بن عفان/بلال بن رباح|Which companion narrated the most hadith?|Abu Hurayrah/Abu Bakr/Uthman ibn Affan/Bilal ibn Rabah|b119
+C|من الذي خدم النبي ﷺ عشر سنين؟|أنس بن مالك/جابر بن عبد الله/عبد الله بن عمر/أبو سعيد الخدري|Who served the Prophet ﷺ for ten years?|Anas ibn Malik/Jabir ibn Abdullah/Abdullah ibn Umar/Abu Sa'id al-Khudri|b6038
+C|من جمع القرآن كتابةً بأمر أبي بكر؟|زيد بن ثابت/أبي بن كعب/معاذ بن جبل/سلمان الفارسي|Who gathered the written Quran by order of Abu Bakr?|Zayd ibn Thabit/Ubayy ibn Ka'b/Mu'adh ibn Jabal/Salman al-Farisi|b4986
+C|في عهد أي خليفة نُسخت المصاحف وأُرسلت إلى الأمصار؟|عثمان بن عفان/أبي بكر الصديق/علي بن أبي طالب/عمر بن الخطاب|Under which caliph were copies of the Mushaf made and sent out?|Uthman ibn Affan/Abu Bakr as-Siddiq/Ali ibn Abi Talib/Umar ibn al-Khattab|b4987
+C|من عم النبي ﷺ الذي استُشهد في أحد؟|حمزة بن عبد المطلب/العباس/أبو طالب/أبو لهب|Which uncle of the Prophet ﷺ was martyred at Uhud?|Hamzah ibn Abdul-Muttalib/Al-Abbas/Abu Talib/Abu Lahab|b4072
+C|من أسلمت أولاً من النساء وآزرت النبي ﷺ؟|خديجة/عائشة/حفصة/أم سلمة|Which woman was the first to believe and support the Prophet ﷺ?|Khadijah/Aishah/Hafsah/Umm Salamah|b3
+C|من أم المؤمنين ابنة عمر بن الخطاب؟|حفصة/عائشة/أم حبيبة/زينب بنت جحش|Which Mother of the Believers was the daughter of Umar?|Hafsah/Aishah/Umm Habibah/Zaynab bint Jahsh|b4005
+C|من أم المؤمنين التي نزلت براءتها في سورة النور؟|عائشة/حفصة/خديجة/ميمونة|Which Mother of the Believers was declared innocent in Surah An-Nur?|Aishah/Hafsah/Khadijah/Maymunah|b4750
+C|من ذات النطاقين؟|أسماء بنت أبي بكر/عائشة بنت أبي بكر/أم عمارة/سمية|Who is known as Dhat an-Nitaqayn (of the two belts)?|Asma bint Abi Bakr/Aishah bint Abi Bakr/Umm Ammarah/Sumayyah|b2979
+C|إلى أي بلد أرسل النبي ﷺ معاذ بن جبل؟|اليمن/مصر/فارس/الحبشة|Where did the Prophet ﷺ send Mu'adh ibn Jabal?|Yemen/Egypt/Persia/Abyssinia|b1395
+C|من الذي دعا له النبي ﷺ: «اللهم فقهه في الدين»؟|عبد الله بن عباس/عبد الله بن عمر/أسامة بن زيد/الحسن بن علي|For whom did the Prophet ﷺ pray: “O Allah, give him understanding of the religion”?|Abdullah ibn Abbas/Abdullah ibn Umar/Usamah ibn Zayd/Al-Hasan ibn Ali|b143
+C|من أهل المدينة الذين نصروا النبي ﷺ؟|الأنصار/المهاجرون/قريش/ثقيف|Who were the people of Madinah who helped the Prophet ﷺ?|The Ansar/The Muhajirun/Quraysh/Thaqif|q59:9
+C|من الذي قال له النبي ﷺ: «أنت مني بمنزلة هارون من موسى»؟|علي بن أبي طالب/أبو بكر الصديق/عثمان بن عفان/العباس|To whom did the Prophet ﷺ say: “You are to me as Harun was to Musa”?|Ali ibn Abi Talib/Abu Bakr as-Siddiq/Uthman ibn Affan/Al-Abbas|b3706
+D|أكمل الحديث: «إنما الأعمال …»|بالنيات/بالكثرة/بالمال/بالنسب|Complete the hadith: “Actions are only …”|by intentions/by quantity/by money/by lineage|b1
+D|أكمل: «المسلم من سلم المسلمون من …»|لسانه ويده/ماله وبيته/علمه وعمله/سيفه فقط|Complete: “The Muslim is he from whose … the Muslims are safe.”|tongue and hand/money and house/knowledge and deeds/sword only|b10
+D|أكمل: «لا يؤمن أحدكم حتى يحب لأخيه …»|ما يحب لنفسه/المال الكثير/طول العمر/ما يحب الناس|Complete: “None of you believes until he loves for his brother …”|what he loves for himself/great wealth/a long life/what people love|b13
+D|أكمل: «خيركم من تعلم … وعلّمه»|القرآن/الشعر/التجارة/الرماية|Complete: “The best of you are those who learn … and teach it.”|the Quran/poetry/trade/archery|b5027
+D|أكمل: «الدين …»|النصيحة/المعاملة/العلم/العمل|Complete: “The religion is …”|sincere advice/manners/knowledge/work|m55
+D|أكمل: «الحياء شعبة من …»|الإيمان/العلم/الصبر/الصلاة|Complete: “Modesty is a branch of …”|faith/knowledge/patience/prayer|b9
+D|أكمل: «ليس الشديد بالصُّرَعة، إنما الشديد الذي …»|يملك نفسه عند الغضب/يغلب الناس/يحمل الأثقال/لا ينام|Complete: “The strong man is not the one who wrestles, but the one who …”|controls himself when angry/defeats people/lifts weights/does not sleep|b6114
+D|أكمل: «كلمتان خفيفتان على اللسان ثقيلتان في الميزان: سبحان الله وبحمده …»|سبحان الله العظيم/الله أكبر كبيراً/والحمد لله/أستغفر الله|Complete: “Two phrases light on the tongue, heavy on the scale: Subhanallahi wa bihamdih, …”|Subhanallahil-Azim/Allahu akbaru kabira/Walhamdu lillah/Astaghfirullah|b6406
+D|أي هذه من علامات المنافق؟|إذا حدّث كذب/إذا وعد وفى/إذا اؤتمن حفظ/إذا قال صدق|Which of these is a sign of a hypocrite?|When he speaks he lies/When he promises he keeps it/When trusted he is faithful/When he speaks he is truthful|b33
+D|أكمل: «من كان يؤمن بالله واليوم الآخر فليقل خيراً أو …»|ليصمت/ليضحك/ليكتب/لينم|Complete: “Whoever believes in Allah and the Last Day, let him say good or …”|be silent/laugh/write/sleep|b6018
+D|من أحق الناس بحسن صحبتي؟ أجاب النبي ﷺ ثلاثاً:|أمك/أبوك/صديقك/معلمك|“Who most deserves my good company?” Three times the Prophet ﷺ answered:|Your mother/Your father/Your friend/Your teacher|m2548
+D|ما أحب الأعمال إلى الله كما في الحديث؟|أدومها وإن قل/أكثرها مرة واحدة/أصعبها دائماً/أشهرها|Which deeds are most beloved to Allah?|The most regular, even if few/The most in one go/Always the hardest/The most famous|b6465
+D|أكمل: «من سلك طريقاً يلتمس فيه علماً سهّل الله له به طريقاً إلى …»|الجنة/المال/السوق/بيته|Complete: “Whoever takes a path seeking knowledge, Allah eases for him a path to …”|Paradise/wealth/the market/his house|m2699
+D|ما أول السبع الموبقات (المهلكات) المذكورة في الحديث؟|الشرك بالله/الغيبة/النوم/الإسراف|Of the seven destructive sins, which is named first?|Shirk/Backbiting/Sleeping/Wasting|b2766
+D|ما سيد الاستغفار؟|اللهم أنت ربي لا إله إلا أنت خلقتني وأنا عبدك…/سبحان الله وبحمده/لا حول ولا قوة إلا بالله/حسبنا الله ونعم الوكيل|What is the best way of asking forgiveness (Sayyid al-Istighfar)?|“O Allah, You are my Lord, none is worthy of worship but You; You created me and I am Your servant…”/Subhanallahi wa bihamdih/La hawla wa la quwwata illa billah/Hasbunallahu wa ni'mal-wakil|b6306
+D|أكمل: «يسّروا ولا …»|تعسّروا/تسرعوا/تناموا/تكثروا|Complete: “Make things easy and do not make them …”|difficult/fast/long/many|b69
+D|أكمل: «من غشّنا …»|فليس منا/فهو أخونا/فعليه صوم/فلا شيء عليه|Complete: “Whoever cheats us …”|is not one of us/is our brother/must fast/owes nothing|m101
+D|بماذا أوصى النبي ﷺ الرجل الذي قال: أوصني؟|لا تغضب/لا تسافر/لا تتاجر/لا تنم|What did the Prophet ﷺ tell the man who asked for advice?|Do not get angry/Do not travel/Do not trade/Do not sleep|b6116
+D|أكمل: «الكلمة الطيبة …»|صدقة/زكاة/صيام/سفر|Complete: “A good word is …”|charity/zakah/fasting/a journey|b2989
+D|ما الغيبة كما عرّفها النبي ﷺ؟|ذكرك أخاك بما يكره/مدح أخيك/زيارة أخيك/السلام على أخيك|How did the Prophet ﷺ define backbiting?|Mentioning your brother with what he dislikes/Praising your brother/Visiting him/Greeting him|m2589
+D|من الذي لا يدخل الجنة كما في الحديث: «لا يدخل الجنة …»؟|نمّام/فقير/مريض/غريب|Complete: “No … will enter Paradise.”|tale-bearer/poor man/sick man/stranger|m105
+D|أكمل: «المؤمن للمؤمن كالبنيان …»|يشد بعضه بعضاً/يعلو بعضه بعضاً/يسقط سريعاً/لا يتغير|Complete: “A believer to another believer is like a building …”|whose parts support each other/whose parts rise above each other/that falls quickly/that never changes|b481
+D|كم صنفاً يظلهم الله في ظله يوم لا ظل إلا ظله في الحديث المشهور؟|سبعة/ثلاثة/عشرة/أربعة|In the famous hadith, how many kinds of people will Allah shade on the Day when there is no other shade?|Seven/Three/Ten/Four|b660
+D|ما أصح كتب الحديث عند جمهور العلماء؟|صحيح البخاري/سنن الترمذي/مسند أحمد/سنن ابن ماجه|Which hadith book do most scholars hold to be the most authentic?|Sahih al-Bukhari/Sunan at-Tirmidhi/Musnad Ahmad/Sunan Ibn Majah|-
+D|من مؤلف «الأربعين» المشهورة و«رياض الصالحين»؟|الإمام النووي/الإمام البخاري/الإمام مالك/ابن كثير|Who wrote the famous “Forty Hadith” and “Riyad as-Salihin”?|Imam an-Nawawi/Imam al-Bukhari/Imam Malik/Ibn Kathir|-
+D|من مؤلف «الموطأ»؟|الإمام مالك/الإمام أحمد/الإمام الشافعي/الإمام مسلم|Who wrote “Al-Muwatta”?|Imam Malik/Imam Ahmad/Imam ash-Shafi'i/Imam Muslim|-
+Q|كم سورة في القرآن؟|١١٤/١٠٠/١٢٠/٩٩|How many surahs are in the Quran?|114/100/120/99|-
+Q|كم جزءاً في القرآن؟|٣٠/٢٠/٤٠/٦٠|How many juz are in the Quran?|30/20/40/60|-
+Q|ما أطول سورة في القرآن؟|البقرة/آل عمران/النساء/الأعراف|What is the longest surah in the Quran?|Al-Baqarah/Ali 'Imran/An-Nisa/Al-A'raf|-
+Q|ما أقصر سورة في القرآن؟|الكوثر/الإخلاص/النصر/العصر|What is the shortest surah in the Quran?|Al-Kawthar/Al-Ikhlas/An-Nasr/Al-Asr|-
+Q|ما أعظم آية في كتاب الله؟|آية الكرسي/آية الدَّين/آخر آية من البقرة/أول آية من الفاتحة|What is the greatest ayah in the Book of Allah?|Ayat al-Kursi/The ayah of debt/The last ayah of al-Baqarah/The first ayah of al-Fatihah|m810
+Q|في أي سورة آية الكرسي؟|البقرة/آل عمران/المائدة/الكهف|In which surah is Ayat al-Kursi?|Al-Baqarah/Ali 'Imran/Al-Ma'idah/Al-Kahf|q2:255
+Q|ما أعظم سورة في القرآن؟|الفاتحة/البقرة/يس/الملك|What is the greatest surah in the Quran?|Al-Fatihah/Al-Baqarah/Ya-Sin/Al-Mulk|b4474
+Q|أي سورة تعدل ثلث القرآن؟|الإخلاص/الفلق/الكافرون/النصر|Which surah equals a third of the Quran?|Al-Ikhlas/Al-Falaq/Al-Kafirun/An-Nasr|b5013
+Q|ما السورة التي لا تبدأ بالبسملة؟|التوبة/الأنفال/يونس/النمل|Which surah does not begin with the basmalah?|At-Tawbah/Al-Anfal/Yunus/An-Naml|-
+Q|ما السورة التي ذُكرت فيها البسملة مرتين؟|النمل/التوبة/هود/الفاتحة|In which surah does the basmalah appear twice?|An-Naml/At-Tawbah/Hud/Al-Fatihah|q27:30
+Q|ما السورتان المعروفتان بالمعوذتين؟|الفلق والناس/الإخلاص والكافرون/الضحى والشرح/الفيل وقريش|Which two surahs are called al-Mu'awwidhatayn?|Al-Falaq and An-Nas/Al-Ikhlas and Al-Kafirun/Ad-Duha and Ash-Sharh/Al-Fil and Quraysh|m814
+Q|ما أطول آية في القرآن؟|آية الدَّين/آية الكرسي/آية النور/آية المباهلة|What is the longest ayah in the Quran?|The ayah of debt/Ayat al-Kursi/The ayah of light/The ayah of mubahalah|q2:282
+Q|ما السورة التي سُميت باسم امرأة؟|مريم/لقمان/يوسف/محمد|Which surah is named after a woman, by her own name?|Maryam/Luqman/Yusuf/Muhammad|-
+Q|في كم سنة نزل القرآن تقريباً؟|٢٣ سنة/١٠ سنوات/سنة واحدة/٤٠ سنة|Over about how many years was the Quran revealed?|23 years/10 years/One year/40 years|b3851
+Q|في أي ليلة أُنزل القرآن؟|ليلة القدر/ليلة العيد/ليلة عاشوراء/ليلة الجمعة|On which night was the Quran sent down?|Laylat al-Qadr/The night of Eid/The night of Ashura/Friday night|q97:1
+Q|أي سورة تنفر الشياطين من البيت الذي تُقرأ فيه؟|البقرة/الكوثر/المسد/الفيل|Shaytan flees from a house in which one surah is recited. Which?|Al-Baqarah/Al-Kawthar/Al-Masad/Al-Fil|m780
+Q|ما أول سورة في ترتيب المصحف؟|الفاتحة/البقرة/العلق/الناس|What is the first surah in the Mushaf?|Al-Fatihah/Al-Baqarah/Al-Alaq/An-Nas|-
+Q|ما آخر سورة في ترتيب المصحف؟|الناس/الفلق/النصر/الإخلاص|What is the last surah in the Mushaf?|An-Nas/Al-Falaq/An-Nasr/Al-Ikhlas|-
+Q|ما أول ما أُمر به القارئ قبل قراءة القرآن؟|الاستعاذة بالله من الشيطان/السجود/الأذان/السلام|What should be said before reciting the Quran?|Seeking refuge in Allah from Shaytan/A prostration/The adhan/A greeting|q16:98
+Q|كيف أُمرنا أن نقرأ القرآن؟|ترتيلاً بتمهل/بسرعة شديدة/بصمت دائماً/بلا تدبر|How are we told to recite the Quran?|Slowly and distinctly (tartil)/Very fast/Always silently/Without reflecting|q73:4
+Q|أي سورة فيها قصة أصحاب الكهف؟|الكهف/القصص/الأنبياء/يوسف|Which surah tells of the People of the Cave?|Al-Kahf/Al-Qasas/Al-Anbiya/Yusuf|q18:9
+Q|عمّ تتحدث سورة الفيل؟|جيش أراد هدم الكعبة/غزوة بدر/سفينة نوح/ناقة صالح|What is Surah al-Fil about?|An army that came to destroy the Ka'bah/The battle of Badr/The ark of Nuh/The camel of Salih|q105:1
+E|ما تحية الإسلام؟|السلام عليكم ورحمة الله وبركاته/صباح الخير/مرحباً/أهلاً وسهلاً|What is the greeting of Islam?|As-salamu alaykum wa rahmatullahi wa barakatuh/Good morning/Hello/Welcome|a5195
+E|ماذا نقول قبل الأكل؟|بسم الله/الحمد لله/الله أكبر/سبحان الله|What do we say before eating?|Bismillah/Alhamdulillah/Allahu akbar/Subhanallah|b5376
+E|ماذا نقول بعد الأكل؟|الحمد لله/بسم الله/إن شاء الله/لا حول ولا قوة إلا بالله|What do we say after eating?|Alhamdulillah/Bismillah/In sha' Allah/La hawla wa la quwwata illa billah|b5458
+E|بأي يد نأكل ونشرب؟|اليمنى/اليسرى/كلتاهما دائماً/لا فرق|With which hand do we eat and drink?|The right/The left/Always both/No difference|b5376
+E|ماذا يقول العاطس؟|الحمد لله/يرحمك الله/بسم الله/سبحان الله|What does a person who sneezes say?|Alhamdulillah/Yarhamuk Allah/Bismillah/Subhanallah|b6224
+E|ماذا نقول لمن عطس وحمد الله؟|يرحمك الله/شكراً/ما شاء الله/آمين|What do we say to someone who sneezes and praises Allah?|Yarhamuk Allah/Thank you/Ma sha' Allah/Amin|b6224
+E|ماذا نفعل عند التثاؤب؟|نرده ما استطعنا ونضع اليد على الفم/نرفع الصوت/نقول آمين/نضحك|What do we do when we yawn?|Hold it back and cover the mouth/Raise the voice/Say amin/Laugh|b6226 m2995
+E|من يبدأ بالسلام: الراكب أم الماشي؟|الراكب يسلم على الماشي/الماشي على الراكب/لا يسلم أحدهما/الأصغر سناً ينتظر|Who greets first, the rider or the walker?|The rider greets the walker/The walker greets the rider/Neither/The younger waits|b6232
+E|كم حقاً للمسلم على المسلم في حديث البخاري؟|خمسة/ثلاثة/سبعة/عشرة|In the hadith of al-Bukhari, how many rights does a Muslim have over another?|Five/Three/Seven/Ten|b1240
+E|كم مرة يستأذن الزائر قبل أن يرجع؟|ثلاث مرات/مرة/خمس مرات/سبع مرات|How many times does a visitor ask permission before leaving?|Three/Once/Five/Seven|b6245
+E|ما أكثر ما يدخل الناس الجنة؟|تقوى الله وحسن الخلق/كثرة المال/القوة/الشهرة|What brings most people into Paradise?|Fear of Allah and good character/Great wealth/Strength/Fame|t2004
+E|ماذا نقول عند المصيبة؟|إنا لله وإنا إليه راجعون/الله أكبر/بسم الله/سبحان الله|What do we say when a calamity strikes?|Inna lillahi wa inna ilayhi raji'un/Allahu akbar/Bismillah/Subhanallah|q2:156
+E|ماذا نقول إذا أردنا فعل شيء في المستقبل؟|إن شاء الله/الحمد لله/أعوذ بالله/آمين|What do we say about something we intend to do in the future?|In sha' Allah/Alhamdulillah/A'udhu billah/Amin|q18:23 q18:24
+E|ما أقل كلمة نهى القرآن عن قولها للوالدين؟|أفّ/لا/نعم/شكراً|What smallest word of annoyance does the Quran forbid saying to parents?|“Uff”/“No”/“Yes”/“Thanks”|q17:23
+E|كيف يكون المشي كما وصف القرآن عباد الرحمن؟|هوناً بتواضع/سريعاً بكبر/بالصراخ/مختالين|How do the servants of the Most Merciful walk?|Gently and humbly/Fast and proudly/Shouting/Arrogantly|q25:63
+E|أي هذه نهت عنها سورة الحجرات؟|السخرية والتجسس والغيبة/السفر والتجارة/الأكل والشرب/القراءة والكتابة|Which of these does Surah al-Hujurat forbid?|Mocking, spying and backbiting/Travel and trade/Eating and drinking/Reading and writing|q49:11 q49:12
+E|بماذا شبّه القرآن الغيبة؟|أكل لحم الأخ ميتاً/شرب الماء/قطع شجرة/حمل حجر|What does the Quran compare backbiting to?|Eating the flesh of one's dead brother/Drinking water/Cutting a tree/Carrying a stone|q49:12
+E|ماذا نفعل إذا جاءنا فاسق بخبر؟|نتبين ونتثبت/نصدقه فوراً/ننشره/نغضب|What do we do if an untrustworthy person brings news?|Check it carefully/Believe it at once/Spread it/Get angry|q49:6
+E|ما حكم الكذب؟|محرم/مستحب/مباح دائماً/واجب|What is the ruling on lying?|Forbidden/Recommended/Always allowed/Obligatory|b6094
+E|إلى ماذا يهدي الصدق؟|إلى البر، والبر إلى الجنة/إلى الفقر/إلى الخسارة/إلى الغضب|What does truthfulness lead to?|Goodness, and goodness leads to Paradise/Poverty/Loss/Anger|b6094
+E|ماذا نقول إذا غضبنا؟|أعوذ بالله من الشيطان الرجيم/بسم الله/الحمد لله/ما شاء الله|What do we say when we get angry?|A'udhu billahi minash-shaytanir-rajim/Bismillah/Alhamdulillah/Ma sha' Allah|b3282
+E|كم مدة الهجر التي لا يحل لمسلم أن يزيد عليها مع أخيه؟|ثلاثة أيام/أسبوع/شهر/يوم|Beyond how long may a Muslim not shun his brother?|Three days/A week/A month/One day|b6065
+E|ما حكم إزالة الأذى عن الطريق؟|من شعب الإيمان وفيه أجر/مكروه/لا أجر فيه/محرم|What about removing something harmful from the road?|A branch of faith, with reward/Disliked/No reward in it/Forbidden|m35
+E|كيف نعامل الجار؟|بالإحسان وكف الأذى/بالتجاهل/بالمنافسة/بالخصام|How should we treat a neighbour?|With kindness, without harming them/By ignoring them/By competing/By quarrelling|b6014 b6018
+E|ما أدب من أتى إلى المسجد وقد أقيمت الصلاة؟|يمشي بسكينة ووقار/يركض/يصيح ليُنتظر/يرجع إلى بيته|How should one come to the mosque when the prayer has started?|Calmly and with dignity/Running/Shouting to be waited for/By going home|b636
+E|بأي رجل ندخل المسجد؟|اليمنى/اليسرى/كلتاهما قفزاً/لا فرق|With which foot do we enter the mosque?|The right/The left/Both, jumping/No difference|-
+E|ما حكم الإسراف في الأكل والشرب؟|منهي عنه/واجب/مستحب/سنة|What is the ruling on excess in eating and drinking?|Forbidden/Obligatory/Recommended/A sunnah|q7:31
+E|على من يعود شكر النعمة؟|من شكر فإنما يشكر لنفسه/على الجيران/على الله تعالى بالنفع/لا يعود على أحد|Who benefits when a person is grateful?|The grateful person himself/The neighbours/Allah gains by it/No one|q31:12
+E|من الذي لا يرحمه الله كما في الحديث؟|من لا يرحم الناس/الفقير/المسافر/المريض|To whom will Allah not show mercy, according to the hadith?|One who shows no mercy to people/The poor/The traveller/The sick|b7376
+E|ماذا نفعل بالأمانة؟|نؤديها إلى أهلها/نحتفظ بها/نبيعها/ننساها|What do we do with a trust?|Return it to its owner/Keep it/Sell it/Forget it|q4:58
+S|ماذا يُبطل الصلاة مما يلي؟|انتقاض الوضوء/نسيان دعاء الاستفتاح/حكّ الجلد مرة/قصر السورة|What makes the prayer invalid?|Losing wudu/Forgetting the opening dua/Scratching once/Reading a short surah|b6954
+S|أيّ فعل يُفسد الصلاة؟|الأكل عمداً/رفع اليدين/الدعاء في السجود/التسبيح|Which act spoils the prayer?|Eating on purpose/Raising the hands/Making dua in prostration/Saying tasbih|-
+H|ما الممنوع على المُحرِم مما يلي؟|قص الشعر/الاغتسال/الجلوس في الظل/لبس الساعة|What may a person in ihram not do?|Cutting the hair/Bathing/Sitting in the shade/Wearing a watch|q2:196
