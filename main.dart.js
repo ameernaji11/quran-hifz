@@ -127895,8 +127895,8 @@ A.aJp.prototype={
 $0(){return B.ax},
 $S:352}
 A.zq.prototype={
-F(a){var s,r,q,p,o,n,m,l,k,j=null,i="Tajawal",h=A.eg(j,!0,j,j,j,j,j,A.o(A.d($.c?"About":"\u0639\u0646 \u0627\u0644\u062a\u0637\u0628\u064a\u0642"),j,j,j,j,j,j,j,j),j,j),g=A.jw(B.b_,B.a9O,38),f=A.o("Quran Hifz",j,j,j,j,A.x(j,j,B.b_,j,j,j,j,j,i,B.f,j,26,j,j,B.a7,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),e="\u0627\u0644\u0625\u0635\u062f\u0627\u0631 "+A.I("1.9.29")
-e=A.o(A.d($.c?"Version 1.9.29":e),j,j,j,j,A.x(j,j,A.r(6),j,j,j,j,j,i,B.f,j,14,j,j,B.m,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)
+F(a){var s,r,q,p,o,n,m,l,k,j=null,i="Tajawal",h=A.eg(j,!0,j,j,j,j,j,A.o(A.d($.c?"About":"\u0639\u0646 \u0627\u0644\u062a\u0637\u0628\u064a\u0642"),j,j,j,j,j,j,j,j),j,j),g=A.jw(B.b_,B.a9O,38),f=A.o("Quran Hifz",j,j,j,j,A.x(j,j,B.b_,j,j,j,j,j,i,B.f,j,26,j,j,B.a7,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),e="\u0627\u0644\u0625\u0635\u062f\u0627\u0631 "+A.I("1.9.30")
+e=A.o(A.d($.c?"Version 1.9.30":e),j,j,j,j,A.x(j,j,A.r(6),j,j,j,j,j,i,B.f,j,14,j,j,B.m,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)
 s=A.o(A.d($.c?"Recite, memorize, review and read the Holy Quran \u2014 completely free":"\u062a\u0633\u0645\u064a\u0639 \u0627\u0644\u0642\u0631\u0622\u0646 \u0627\u0644\u0643\u0631\u064a\u0645 \u0648\u062d\u0641\u0638\u0647 \u0648\u0645\u0631\u0627\u062c\u0639\u062a\u0647 \u0648\u0642\u0631\u0627\u0621\u062a\u0647 \u2014 \u0645\u062c\u0627\u0646\u0627\u064b \u0628\u0627\u0644\u0643\u0627\u0645\u0644"),j,j,j,j,A.x(j,j,j,j,j,j,j,j,i,B.f,j,15,j,j,B.x,j,j,!0,j,j,j,j,j,j,j,j),B.y,j,j)
 r=A.o(A.d($.c?"Quran text in Uthmani script from Quran.com\n(Madani Mushaf \u2014 King Fahd Complex)\nHafs fonts by the King Fahd Complex":"\u0646\u0635 \u0627\u0644\u0642\u0631\u0622\u0646 \u0627\u0644\u0643\u0631\u064a\u0645 \u0628\u0627\u0644\u0631\u0633\u0645 \u0627\u0644\u0639\u062b\u0645\u0627\u0646\u064a \u0645\u0646 Quran.com\n(\u0645\u0635\u062d\u0641 \u0627\u0644\u0645\u062f\u064a\u0646\u0629 \u2014 \u0645\u062c\u0645\u0639 \u0627\u0644\u0645\u0644\u0643 \u0641\u0647\u062f)\n\u062e\u0637\u0651\u0627 \u062d\u0641\u0635 \u0645\u0646 \u0645\u062c\u0645\u0639 \u0627\u0644\u0645\u0644\u0643 \u0641\u0647\u062f \u0644\u0637\u0628\u0627\u0639\u0629 \u0627\u0644\u0645\u0635\u062d\u0641 \u0627\u0644\u0634\u0631\u064a\u0641"),j,j,j,j,A.x(j,j,j,j,j,j,j,j,i,B.f,j,14,j,j,B.m,j,j,!0,j,j,j,j,j,j,j,j),B.y,j,j)
 q=A.o(A.d($.c?"No ads | No accounts | Data stays on this device":"\u0644\u0627 \u0625\u0639\u0644\u0627\u0646\u0627\u062a | \u0644\u0627 \u062d\u0633\u0627\u0628\u0627\u062a | \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0645\u062d\u0641\u0648\u0638\u0629 \u0639\u0644\u0649 \u0627\u0644\u062c\u0647\u0627\u0632 \u0641\u0642\u0637"),j,j,j,j,A.x(j,j,B.ek,j,j,j,j,j,i,B.f,j,13,j,j,B.m,j,j,!0,j,j,j,j,j,j,j,j),B.y,j,j)
@@ -135647,8 +135647,8 @@ if(A.K_()!==B.LB){r=A.aF(B.rf,A.r(3),j,28)
 q=A.o(A.d($.c?"Move my progress":"\u0627\u0646\u0642\u0644 \u062a\u0642\u062f\u0651\u0645\u064a"),j,j,j,j,A.x(j,j,j,j,j,j,j,j,i,B.f,j,17,j,j,B.u,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)
 h.push(A.h5(A.db(!1,j,j,j,!0,j,j,j,!0,j,r,j,j,j,j,new A.aK7(s,a),!1,j,j,j,j,j,A.o(A.d($.c?"Between the old and new links, or to the home screen":"\u0628\u064a\u0646 \u0627\u0644\u0631\u0627\u0628\u0637 \u0627\u0644\u0642\u062f\u064a\u0645 \u0648\u0627\u0644\u062c\u062f\u064a\u062f\u060c \u0623\u0648 \u0625\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629"),j,j,j,j,A.x(j,j,A.r(6),j,j,j,j,j,i,B.f,j,13,j,j,B.m,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),j,q,j,j,B.jD,j),j,j,B.cR,j))}s=A.aF(B.a8K,A.r(3),j,j)
 r=A.o(A.d($.c?"About":"\u0639\u0646 \u0627\u0644\u062a\u0637\u0628\u064a\u0642"),j,j,j,j,j,j,j,j)
-q="\u0627\u0644\u0625\u0635\u062f\u0627\u0631 "+A.I("1.9.29")
-h.push(A.h5(A.db(!1,j,j,j,!0,j,j,j,!0,j,s,j,j,j,j,new A.aK8(a),!1,j,j,j,j,j,A.o(A.d($.c?"Version 1.9.29":q),j,j,j,j,j,j,j,j),j,r,j,j,B.jD,j),j,j,j,j))
+q="\u0627\u0644\u0625\u0635\u062f\u0627\u0631 "+A.I("1.9.30")
+h.push(A.h5(A.db(!1,j,j,j,!0,j,j,j,!0,j,s,j,j,j,j,new A.aK8(a),!1,j,j,j,j,j,A.o(A.d($.c?"Version 1.9.30":q),j,j,j,j,j,j,j,j),j,r,j,j,B.jD,j),j,j,j,j))
 return A.dK(h,j,j,B.cB,j,B.a0,!1)},
 $S:330}
 A.aK5.prototype={
